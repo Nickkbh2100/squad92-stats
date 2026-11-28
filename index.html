@@ -365,6 +365,7 @@ async function load() {
   state.n = config.matchesPerPlayer || 20;
   for (const b of document.querySelectorAll('#seg button')) b.setAttribute('aria-pressed', String(Number(b.dataset.n) === state.n));
   render();
+  loadCheckedAt();
 }
 
 // Hver spillers kampliste (nyeste først)
@@ -423,12 +424,33 @@ function teamStats(list) {
   };
 }
 
+// Statuslinje: nyeste kamp + hvornår siden sidst tjekkede for nye kampe (seneste vellykkede GitHub-kørsel)
+const weekday = new Intl.DateTimeFormat('da-DK', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+function renderStatus() {
+  const newest = state.data?.matches?.[0]?.createdAt;
+  const parts = ['PUBG · PC'];
+  if (newest) parts.push(`nyeste kamp ${weekday.format(new Date(newest))}`);
+  const checked = state.checkedAt || state.data?.updatedAt;
+  if (checked) parts.push(`tjekket for nye kampe ${rel(checked)}`);
+  document.getElementById('sub').textContent = parts.join(' · ');
+}
+async function loadCheckedAt() {
+  try {
+    const owner = location.hostname.split('.')[0];
+    const repo = location.pathname.split('/').filter(Boolean)[0];
+    if (!location.hostname.endsWith('github.io') || !repo) return;
+    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/update-stats.yml/runs?status=success&per_page=1`);
+    if (!r.ok) return;
+    const run = (await r.json()).workflow_runs?.[0];
+    if (run?.updated_at) { state.checkedAt = run.updated_at; renderStatus(); }
+  } catch { /* ingen adgang til GitHub API – vis bare datatidspunktet */ }
+}
+
 function render() {
   const app = document.getElementById('app');
   app.replaceChildren();
   const { data } = state;
-  document.getElementById('sub').textContent = 'PUBG · PC' +
-    (data.updatedAt ? ` · senest opdateret ${rel(data.updatedAt)}` : '');
+  renderStatus();
 
   if (!data.matches.length) {
     app.append(el('div', { class: 'card empty', style: 'margin-top:16px' },
@@ -953,6 +975,7 @@ document.getElementById('seg').addEventListener('click', (e) => {
 // Hent nye data automatisk hvert 5. minut, mens siden er åben
 setInterval(async () => {
   if (document.hidden || !state.data) return;
+  loadCheckedAt();
   try {
     const data = await fetch('data/matches.json', { cache: 'no-store' }).then((r) => r.json());
     if (data.updatedAt === state.data.updatedAt) return;
