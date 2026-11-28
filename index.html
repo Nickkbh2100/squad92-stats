@@ -431,7 +431,8 @@ function renderStatus() {
   const parts = ['PUBG · PC'];
   if (newest) parts.push(`nyeste kamp ${weekday.format(new Date(newest))}`);
   const checked = state.checkedAt || state.data?.updatedAt;
-  if (checked) parts.push(`tjekket for nye kampe ${rel(checked)}`);
+  if (state.checkingNow) parts.push('tjekker for nye kampe lige nu');
+  else if (checked) parts.push(`tjekket for nye kampe ${rel(checked)}`);
   document.getElementById('sub').textContent = parts.join(' · ');
 }
 async function loadCheckedAt() {
@@ -439,10 +440,13 @@ async function loadCheckedAt() {
     const owner = location.hostname.split('.')[0];
     const repo = location.pathname.split('/').filter(Boolean)[0];
     if (!location.hostname.endsWith('github.io') || !repo) return;
-    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/update-stats.yml/runs?status=success&per_page=1`);
+    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}/actions/workflows/update-stats.yml/runs?per_page=5`);
     if (!r.ok) return;
-    const run = (await r.json()).workflow_runs?.[0];
-    if (run?.updated_at) { state.checkedAt = run.updated_at; renderStatus(); }
+    const runs = (await r.json()).workflow_runs || [];
+    state.checkingNow = runs.some((x) => x.status === 'in_progress');
+    const ok = runs.find((x) => x.conclusion === 'success');
+    if (ok?.updated_at) state.checkedAt = ok.updated_at;
+    renderStatus();
   } catch { /* ingen adgang til GitHub API – vis bare datatidspunktet */ }
 }
 

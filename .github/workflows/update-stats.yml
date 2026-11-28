@@ -2,10 +2,11 @@ name: Opdater PUBG stats
 
 on:
   schedule:
-    # GitHub bruger UTC. 19-23 UTC dækker kl. 21-01 dansk tid både vinter (UTC+1) og sommer (UTC+2).
-    - cron: "3-59/10 19-23 * * *"   # aften: hvert 10. minut
-    - cron: "23 0-18 * * *"         # resten af døgnet: hver time
-  workflow_dispatch: {}      # kan også startes manuelt under "Actions"
+    # GitHub bruger UTC, og planlagte kørsler bliver ofte forsinket eller sprunget over.
+    # Derfor: én kørsel i timen, og om aftenen bliver kørslen ved og tjekker hvert 10. minut.
+    - cron: "7 * * * *"          # hver time
+    - cron: "37 19-23 * * *"     # ekstra start om aftenen, hvis den første bliver droppet
+  workflow_dispatch: {}          # kan også startes manuelt under "Actions" (tjekker én gang)
 
 permissions:
   contents: write
@@ -17,23 +18,38 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Hent kampe
+      - name: Hent kampe og gem nye data
         env:
           PUBG_API_KEY: ${{ secrets.PUBG_API_KEY }}
-        run: node scripts/fetch.mjs
-      - name: Gem nye data
+          EVENT: ${{ github.event_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "Ingen ændringer."
-          else
-            git commit -m "Opdater stats"
-            git push
-          fi
+
+          # 19-23 UTC = kl. 21-01 dansk tid (vinter) / 20-02 (sommer):
+          # tjek hvert 10. minut i ca. en time. Ellers: ét tjek.
+          passes=1
+          hour=$(date -u +%H)
+          if [ "$EVENT" = "schedule" ] && [ "$hour" -ge 19 ] && [ "$hour" -le 23 ]; then passes=6; fi
+          echo "Tjekker $passes gang(e)."
+
+          for i in $(seq 1 $passes); do
+            echo "::group::Tjek $i af $passes ($(date -u +%H:%M) UTC)"
+            git pull -q --rebase origin main || true
+            node scripts/fetch.mjs
+            git add data/
+            if git diff --cached --quiet; then
+              echo "Ingen ændringer."
+            else
+              git commit -q -m "Opdater stats"
+              git pull -q --rebase origin main && git push -q && echo "Nye data gemt."
+            fi
+            echo "::endgroup::"
+            if [ "$i" -lt "$passes" ]; then sleep 540; fi
+          done
