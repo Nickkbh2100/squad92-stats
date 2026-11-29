@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T21:27:44.506Z",
+ "updatedAt": "2026-11-29T21:45:58.260Z",
  "profilesAt": "2026-11-29T20:15:24.408Z",
  "seasons": {
   "at": "2026-11-29T20:14:23.115Z",
@@ -17,6 +17,32 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e",
+     "at": "2026-11-29T21:21:26Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 133,
+     "k": 3,
+     "kn": 2,
+     "place": 3,
+     "lk": 146,
+     "t": 777
+    },
+    {
+     "id": "e6be8c08-23bb-4c48-99e1-21c3bca27b71",
+     "at": "2026-11-29T21:13:28Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 168,
+     "k": 2,
+     "kn": 1,
+     "place": 33,
+     "lk": 56,
+     "t": 361
+    },
     {
      "id": "91664f2d-10b7-4315-a5e4-82b18f3a69b7",
      "at": "2026-11-29T20:58:15Z",
@@ -1458,6 +1484,32 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e",
+     "at": "2026-11-29T21:21:26Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 868,
+     "k": 5,
+     "kn": 4,
+     "place": 3,
+     "lk": 181,
+     "t": 979
+    },
+    {
+     "id": "e6be8c08-23bb-4c48-99e1-21c3bca27b71",
+     "at": "2026-11-29T21:13:28Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 32,
+     "k": 0,
+     "kn": 0,
+     "place": 33,
+     "lk": 0,
+     "t": 223
+    },
     {
      "id": "91664f2d-10b7-4315-a5e4-82b18f3a69b7",
      "at": "2026-11-29T20:58:15Z",
@@ -7093,6 +7145,8 @@
   "415ce8d8-aedf-48e4-9fd4-76b5c7b39183": "2026-11-29T20:27:32Z",
   "91664f2d-10b7-4315-a5e4-82b18f3a69b7": "2026-11-29T20:58:15Z",
   "268f6d36-ea47-4504-a3c0-90d31726268b": "2026-11-29T20:44:39Z",
-  "c3734d6e-c3e9-4ca3-90d5-ce85eb723e4c": "2026-11-29T20:52:38Z"
+  "c3734d6e-c3e9-4ca3-90d5-ce85eb723e4c": "2026-11-29T20:52:38Z",
+  "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e": "2026-11-29T21:21:26Z",
+  "e6be8c08-23bb-4c48-99e1-21c3bca27b71": "2026-11-29T21:13:28Z"
  }
 }
