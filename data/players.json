@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T08:48:47.351Z",
- "profilesAt": "2026-11-30T03:03:03.122Z",
+ "updatedAt": "2026-11-30T10:25:38.697Z",
+ "profilesAt": "2026-11-30T10:25:38.691Z",
  "seasons": {
   "at": "2026-11-29T20:14:23.115Z",
   "current": "division.bro.official.pc-2018-44",
@@ -4706,6 +4706,58 @@
    "name": "92Diamond",
    "games": [
     {
+     "id": "df8d6629-77b7-4a9a-94f4-9412ac975e31",
+     "at": "2026-11-30T08:55:10Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 627,
+     "k": 6,
+     "kn": 4,
+     "place": 1,
+     "lk": 323,
+     "t": 1608
+    },
+    {
+     "id": "7c3e736c-c3b0-4add-999d-be8da698ad48",
+     "at": "2026-11-30T08:43:44Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 472,
+     "k": 6,
+     "kn": 4,
+     "place": 15,
+     "lk": 184,
+     "t": 422
+    },
+    {
+     "id": "637bde10-aaeb-481e-a7a8-1c6ba8fdc87a",
+     "at": "2026-11-30T08:40:13Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 29,
+     "lk": 0,
+     "t": 88
+    },
+    {
+     "id": "d663eb38-fae0-4bca-913c-e4cd56a02e0e",
+     "at": "2026-11-30T08:22:18Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 506,
+     "k": 5,
+     "kn": 4,
+     "place": 21,
+     "lk": 286,
+     "t": 851
+    },
+    {
      "id": "b1613b0f-bf35-4e1b-a888-7102bddd19f0",
      "at": "2026-11-30T08:18:25Z",
      "mode": "duo-fpp",
@@ -5968,29 +6020,29 @@
     }
    ],
    "lifetime": {
-    "rounds": 5809,
-    "wins": 274,
-    "top10s": 2025,
-    "kills": 6118,
-    "damage": 875088.9,
-    "headshots": 1516,
-    "dbnos": 3601,
-    "assists": 1348,
+    "rounds": 5814,
+    "wins": 275,
+    "top10s": 2026,
+    "kills": 6135,
+    "damage": 876693.2,
+    "headshots": 1517,
+    "dbnos": 3613,
+    "assists": 1349,
     "revives": 1244,
-    "seconds": 4462820.3,
+    "seconds": 4465939.3,
     "longestKill": 666,
     "roundMostKills": 27,
-    "walkKm": 6487.7,
-    "rideKm": 7984
+    "walkKm": 6494,
+    "rideKm": 7989.3
    },
    "weapons": [
     {
      "id": "Item_Weapon_MP5K_C",
      "name": "MP5K",
-     "kills": 648,
-     "damage": 72522,
+     "kills": 650,
+     "damage": 72635,
      "headshots": 293,
-     "knocks": 328,
+     "knocks": 329,
      "longestKill": 85,
      "mostKillsInAGame": 13,
      "level": 35
@@ -5998,10 +6050,10 @@
     {
      "id": "Item_Weapon_Kar98k_C",
      "name": "Kar98k",
-     "kills": 465,
-     "damage": 75884,
-     "headshots": 382,
-     "knocks": 344,
+     "kills": 466,
+     "damage": 76050,
+     "headshots": 383,
+     "knocks": 345,
      "longestKill": 564,
      "mostKillsInAGame": 15,
      "level": 82
@@ -6053,24 +6105,24 @@
     {
      "id": "Item_Weapon_M249_C",
      "name": "M249",
-     "kills": 253,
-     "damage": 34716,
-     "headshots": 143,
-     "knocks": 166,
+     "kills": 256,
+     "damage": 35050,
+     "headshots": 144,
+     "knocks": 167,
      "longestKill": 287,
      "mostKillsInAGame": 7,
-     "level": 58
+     "level": 59
     },
     {
      "id": "Item_Weapon_Mini14_C",
      "name": "Mini 14",
-     "kills": 249,
-     "damage": 38879,
+     "kills": 252,
+     "damage": 39101,
      "headshots": 160,
-     "knocks": 129,
+     "knocks": 131,
      "longestKill": 666,
      "mostKillsInAGame": 7,
-     "level": 75
+     "level": 76
     },
     {
      "id": "Item_Weapon_UMP_C",
@@ -6097,24 +6149,24 @@
     {
      "id": "Item_Weapon_FNFal_C",
      "name": "SLR",
-     "kills": 153,
-     "damage": 26130,
+     "kills": 155,
+     "damage": 26230,
      "headshots": 106,
-     "knocks": 94,
+     "knocks": 96,
      "longestKill": 325,
      "mostKillsInAGame": 10,
-     "level": 16
+     "level": 17
     },
     {
      "id": "Item_Weapon_Dragunov_C",
      "name": "Dragunov",
-     "kills": 149,
-     "damage": 27789,
+     "kills": 152,
+     "damage": 28047,
      "headshots": 93,
-     "knocks": 70,
+     "knocks": 72,
      "longestKill": 436,
      "mostKillsInAGame": 6,
-     "level": 86
+     "level": 87
     },
     {
      "id": "Item_Weapon_SKS_C",
@@ -6128,6 +6180,17 @@
      "level": 13
     },
     {
+     "id": "Item_Weapon_AUG_C",
+     "name": "AUG",
+     "kills": 130,
+     "damage": 14663,
+     "headshots": 56,
+     "knocks": 58,
+     "longestKill": 81,
+     "mostKillsInAGame": 12,
+     "level": 55
+    },
+    {
      "id": "Item_Weapon_M16A4_C",
      "name": "M16A4",
      "kills": 129,
@@ -6137,17 +6200,6 @@
      "longestKill": 422,
      "mostKillsInAGame": 9,
      "level": 74
-    },
-    {
-     "id": "Item_Weapon_AUG_C",
-     "name": "AUG",
-     "kills": 128,
-     "damage": 14380,
-     "headshots": 55,
-     "knocks": 56,
-     "longestKill": 76,
-     "mostKillsInAGame": 12,
-     "level": 55
     },
     {
      "id": "Item_Weapon_BerylM762_C",
@@ -6197,7 +6249,7 @@
      "id": "Item_Weapon_Grenade_C",
      "name": "Grenade",
      "kills": 78,
-     "damage": 12505,
+     "damage": 12532,
      "headshots": 0,
      "knocks": 50,
      "longestKill": 76,
@@ -6229,10 +6281,10 @@
     {
      "id": "Item_Weapon_Winchester_C",
      "name": "S1897",
-     "kills": 64,
-     "damage": 7339,
+     "kills": 65,
+     "damage": 7439,
      "headshots": 12,
-     "knocks": 29,
+     "knocks": 30,
      "longestKill": 34,
      "mostKillsInAGame": 4,
      "level": 35
@@ -6591,20 +6643,20 @@
     }
    ],
    "year": {
-    "rounds": 1352,
-    "wins": 94,
-    "top10s": 552,
-    "kills": 2222,
-    "damage": 301493.8,
-    "headshots": 549,
-    "dbnos": 1457,
-    "assists": 443,
+    "rounds": 1357,
+    "wins": 95,
+    "top10s": 553,
+    "kills": 2239,
+    "damage": 303098.1,
+    "headshots": 550,
+    "dbnos": 1469,
+    "assists": 444,
     "revives": 288,
-    "seconds": 1097505,
+    "seconds": 1100624,
     "longestKill": 558,
     "roundMostKills": 27,
-    "walkKm": 2176.3,
-    "rideKm": 2251.8
+    "walkKm": 2182.6,
+    "rideKm": 2257
    }
   }
  },
@@ -6985,20 +7037,20 @@
     "rideKm": 407
    },
    "division.bro.official.pc-2018-44": {
-    "rounds": 96,
-    "wins": 13,
-    "top10s": 53,
-    "kills": 165,
-    "damage": 22768.3,
-    "headshots": 40,
-    "dbnos": 105,
-    "assists": 30,
+    "rounds": 101,
+    "wins": 14,
+    "top10s": 54,
+    "kills": 182,
+    "damage": 24372.6,
+    "headshots": 41,
+    "dbnos": 117,
+    "assists": 31,
     "revives": 23,
-    "seconds": 87979,
+    "seconds": 91098,
     "longestKill": 456.6,
     "roundMostKills": 9,
-    "walkKm": 169.8,
-    "rideKm": 205.2
+    "walkKm": 176.1,
+    "rideKm": 210.4
    }
   }
  },
@@ -7161,6 +7213,10 @@
   "c3734d6e-c3e9-4ca3-90d5-ce85eb723e4c": "2026-11-29T20:52:38Z",
   "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e": "2026-11-29T21:21:26Z",
   "e6be8c08-23bb-4c48-99e1-21c3bca27b71": "2026-11-29T21:13:28Z",
-  "b1613b0f-bf35-4e1b-a888-7102bddd19f0": "2026-11-30T08:18:25Z"
+  "b1613b0f-bf35-4e1b-a888-7102bddd19f0": "2026-11-30T08:18:25Z",
+  "df8d6629-77b7-4a9a-94f4-9412ac975e31": "2026-11-30T08:55:10Z",
+  "7c3e736c-c3b0-4add-999d-be8da698ad48": "2026-11-30T08:43:44Z",
+  "637bde10-aaeb-481e-a7a8-1c6ba8fdc87a": "2026-11-30T08:40:13Z",
+  "d663eb38-fae0-4bca-913c-e4cd56a02e0e": "2026-11-30T08:22:18Z"
  }
 }
