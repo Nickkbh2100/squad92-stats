@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:25:38.693Z",
+ "updatedAt": "2026-11-30T21:09:48.698Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,143 @@
   }
  ],
  "matches": [
+  {
+   "id": "763730cd-f8df-4e4a-8812-e5a6478a96e5",
+   "createdAt": "2026-11-30T20:32:55Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1702,
+   "teams": [
+    {
+     "rank": 3,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 96.4,
+       "kills": 0,
+       "assists": 1,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 1342,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 461.9,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 1680,
+       "longestKill": 8.1,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 283.1,
+       "kills": 2,
+       "assists": 0,
+       "dbnos": 4,
+       "headshots": 0,
+       "revives": 2,
+       "timeSurvived": 1680,
+       "longestKill": 41.9,
+       "deathType": "byplayer",
+       "winPlace": 3
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/11/30/21/02/613574da-ed01-11f1-87ad-f2273afd4d61-telemetry.json",
+   "weapons": {
+    "Vykso": {
+     "M249": [
+      28,
+      0,
+      0
+     ],
+     "Frag Grenade": [
+      27,
+      0,
+      0
+     ],
+     "Mini 14": [
+      41,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "AUG A3": [
+      161,
+      0,
+      1
+     ],
+     "M24": [
+      291,
+      0,
+      0
+     ],
+     "Frag Grenade": [
+      10,
+      1,
+      0
+     ]
+    },
+    "92EFFEKTEN": {
+     "UMP9": [
+      84,
+      2,
+      1
+     ],
+     "Mk12": [
+      24,
+      0,
+      0
+     ],
+     "Kar98k": [
+      76,
+      1,
+      0
+     ],
+     "MP5K": [
+      100,
+      1,
+      1
+     ]
+    }
+   },
+   "revives": [
+    [
+     "92EFFEKTEN",
+     "Vykso"
+    ],
+    [
+     "Vykso",
+     "92EFFEKTEN"
+    ],
+    [
+     "92EFFEKTEN",
+     "Nick-kbh"
+    ]
+   ],
+   "downs": {
+    "Vykso": 2,
+    "92EFFEKTEN": 2,
+    "Nick-kbh": 1
+   },
+   "replay": 1
+  },
   {
    "id": "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e",
    "createdAt": "2026-11-29T21:21:26Z",
@@ -7626,6 +7763,7 @@
   "df8d6629-77b7-4a9a-94f4-9412ac975e31": "2026-11-30T08:55:10Z",
   "7c3e736c-c3b0-4add-999d-be8da698ad48": "2026-11-30T08:43:44Z",
   "637bde10-aaeb-481e-a7a8-1c6ba8fdc87a": "2026-11-30T08:40:13Z",
-  "d663eb38-fae0-4bca-913c-e4cd56a02e0e": "2026-11-30T08:22:18Z"
+  "d663eb38-fae0-4bca-913c-e4cd56a02e0e": "2026-11-30T08:22:18Z",
+  "763730cd-f8df-4e4a-8812-e5a6478a96e5": "2026-11-30T20:32:55Z"
  }
 }

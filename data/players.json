@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T17:07:37.888Z",
+ "updatedAt": "2026-11-30T21:09:48.701Z",
  "profilesAt": "2026-11-30T17:07:37.883Z",
  "seasons": {
   "at": "2026-11-29T20:14:23.115Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "763730cd-f8df-4e4a-8812-e5a6478a96e5",
+     "at": "2026-11-30T20:32:55Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 462,
+     "k": 1,
+     "kn": 1,
+     "place": 3,
+     "lk": 8,
+     "t": 1680
+    },
     {
      "id": "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e",
      "at": "2026-11-29T21:21:26Z",
@@ -1484,6 +1497,19 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "763730cd-f8df-4e4a-8812-e5a6478a96e5",
+     "at": "2026-11-30T20:32:55Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 96,
+     "k": 0,
+     "kn": 0,
+     "place": 3,
+     "lk": 0,
+     "t": 1342
+    },
     {
      "id": "2f02fe18-7e4c-4bad-9ded-4e3e24cbc83e",
      "at": "2026-11-29T21:21:26Z",
@@ -2997,6 +3023,19 @@
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
    "name": "92EFFEKTEN",
    "games": [
+    {
+     "id": "763730cd-f8df-4e4a-8812-e5a6478a96e5",
+     "at": "2026-11-30T20:32:55Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 283,
+     "k": 2,
+     "kn": 4,
+     "place": 3,
+     "lk": 42,
+     "t": 1680
+    },
     {
      "id": "a5df8b33-a52a-4160-862a-7828c6c37442",
      "at": "2026-11-24T21:12:28Z",
@@ -7217,6 +7256,7 @@
   "df8d6629-77b7-4a9a-94f4-9412ac975e31": "2026-11-30T08:55:10Z",
   "7c3e736c-c3b0-4add-999d-be8da698ad48": "2026-11-30T08:43:44Z",
   "637bde10-aaeb-481e-a7a8-1c6ba8fdc87a": "2026-11-30T08:40:13Z",
-  "d663eb38-fae0-4bca-913c-e4cd56a02e0e": "2026-11-30T08:22:18Z"
+  "d663eb38-fae0-4bca-913c-e4cd56a02e0e": "2026-11-30T08:22:18Z",
+  "763730cd-f8df-4e4a-8812-e5a6478a96e5": "2026-11-30T20:32:55Z"
  }
 }
