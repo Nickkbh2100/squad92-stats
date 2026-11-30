@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T21:09:48.698Z",
+ "updatedAt": "2026-11-30T21:36:57.372Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,136 @@
   }
  ],
  "matches": [
+  {
+   "id": "de28be92-60e9-4776-863c-ac5a7abf7dca",
+   "createdAt": "2026-11-30T21:02:31Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1608,
+   "teams": [
+    {
+     "rank": 16,
+     "won": false,
+     "players": [
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 25.1,
+       "kills": 0,
+       "assists": 1,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 530,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 16
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 159.7,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 2,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 534,
+       "longestKill": 82.3,
+       "deathType": "byplayer",
+       "winPlace": 16
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 157.9,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 534,
+       "longestKill": 6.5,
+       "deathType": "byplayer",
+       "winPlace": 16
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 152.8,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 365,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 16
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/11/30/21/30/4194393e-ed05-11f1-bbae-1a583204ae56-telemetry.json",
+   "weapons": {
+    "Vykso": {
+     "UMP9": [
+      78,
+      1,
+      1
+     ],
+     "S1897": [
+      81,
+      1,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "Tommy Gun": [
+      25,
+      0,
+      0
+     ]
+    },
+    "92Diamond": {
+     "Frag Grenade": [
+      100,
+      1,
+      0
+     ],
+     "Beryl": [
+      53,
+      0,
+      0
+     ]
+    },
+    "92EFFEKTEN": {
+     "S686": [
+      139,
+      0,
+      1
+     ],
+     "AUG A3": [
+      19,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [
+    [
+     "Vykso",
+     "Nick-kbh"
+    ]
+   ],
+   "downs": {
+    "92Diamond": 1,
+    "Nick-kbh": 2,
+    "92EFFEKTEN": 1
+   },
+   "replay": 1
+  },
   {
    "id": "763730cd-f8df-4e4a-8812-e5a6478a96e5",
    "createdAt": "2026-11-30T20:32:55Z",
@@ -7764,6 +7894,7 @@
   "7c3e736c-c3b0-4add-999d-be8da698ad48": "2026-11-30T08:43:44Z",
   "637bde10-aaeb-481e-a7a8-1c6ba8fdc87a": "2026-11-30T08:40:13Z",
   "d663eb38-fae0-4bca-913c-e4cd56a02e0e": "2026-11-30T08:22:18Z",
-  "763730cd-f8df-4e4a-8812-e5a6478a96e5": "2026-11-30T20:32:55Z"
+  "763730cd-f8df-4e4a-8812-e5a6478a96e5": "2026-11-30T20:32:55Z",
+  "de28be92-60e9-4776-863c-ac5a7abf7dca": "2026-11-30T21:02:31Z"
  }
 }
