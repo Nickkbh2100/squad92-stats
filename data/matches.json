@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:05:53.177Z",
+ "updatedAt": "2026-12-02T21:14:56.068Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,109 @@
   }
  ],
  "matches": [
+  {
+   "id": "ca25feaa-4862-4e85-a90e-cac6a4e6a996",
+   "createdAt": "2026-12-02T20:39:15Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1619,
+   "teams": [
+    {
+     "rank": 11,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 327.3,
+       "kills": 2,
+       "assists": 0,
+       "dbnos": 2,
+       "headshots": 2,
+       "revives": 1,
+       "timeSurvived": 960,
+       "longestKill": 50.9,
+       "deathType": "byplayer",
+       "winPlace": 11
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 97.5,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 610,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 11
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 331.2,
+       "kills": 1,
+       "assists": 1,
+       "dbnos": 2,
+       "headshots": 1,
+       "revives": 0,
+       "timeSurvived": 954,
+       "longestKill": 2.7,
+       "deathType": "byplayer",
+       "winPlace": 11
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/02/21/07/624f5e65-ee94-11f1-9ffc-6ef4e4eb93a4-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "RPD": [
+      227,
+      1,
+      2
+     ],
+     "Kar98k": [
+      100,
+      1,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "AUG A3": [
+      209,
+      1,
+      1
+     ],
+     "Mk12": [
+      122,
+      1,
+      0
+     ]
+    },
+    "Vykso": {
+     "MP5K": [
+      98,
+      1,
+      0
+     ]
+    }
+   },
+   "revives": [
+    [
+     "92Diamond",
+     "Nick-kbh"
+    ]
+   ],
+   "downs": {
+    "Vykso": 1,
+    "Nick-kbh": 2
+   },
+   "replay": 1
+  },
   {
    "id": "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8",
    "createdAt": "2026-12-02T20:29:54Z",
@@ -8380,6 +8483,7 @@
   "615978c1-b06f-4cf3-aecc-3daeba40ff70": "2026-12-02T08:51:01Z",
   "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8": "2026-12-02T20:29:54Z",
   "6cb2df34-d166-4211-979f-bea5007c758a": "2026-12-02T20:22:49Z",
-  "9ef607b3-151e-4f01-8ac4-c40203260195": "2026-12-02T20:03:46Z"
+  "9ef607b3-151e-4f01-8ac4-c40203260195": "2026-12-02T20:03:46Z",
+  "ca25feaa-4862-4e85-a90e-cac6a4e6a996": "2026-12-02T20:39:15Z"
  }
 }
