@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:14:56.072Z",
+ "updatedAt": "2026-12-02T21:32:59.784Z",
  "profilesAt": "2026-12-02T19:01:42.228Z",
  "seasons": {
   "at": "2026-12-02T04:22:11.304Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "ecff10a9-66a6-4a3c-b144-a584cc9902b3",
+     "at": "2026-12-02T20:58:54Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 301,
+     "k": 2,
+     "kn": 1,
+     "place": 1,
+     "lk": 499,
+     "t": 1664
+    },
     {
      "id": "ca25feaa-4862-4e85-a90e-cac6a4e6a996",
      "at": "2026-12-02T20:39:15Z",
@@ -1588,6 +1601,19 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "ecff10a9-66a6-4a3c-b144-a584cc9902b3",
+     "at": "2026-12-02T20:58:54Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 558,
+     "k": 5,
+     "kn": 2,
+     "place": 1,
+     "lk": 382,
+     "t": 1664
+    },
     {
      "id": "ca25feaa-4862-4e85-a90e-cac6a4e6a996",
      "at": "2026-12-02T20:39:15Z",
@@ -4927,6 +4953,19 @@
    "name": "92Diamond",
    "games": [
     {
+     "id": "ecff10a9-66a6-4a3c-b144-a584cc9902b3",
+     "at": "2026-12-02T20:58:54Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 408,
+     "k": 2,
+     "kn": 2,
+     "place": 1,
+     "lk": 246,
+     "t": 1244
+    },
+    {
      "id": "ca25feaa-4862-4e85-a90e-cac6a4e6a996",
      "at": "2026-12-02T20:39:15Z",
      "mode": "squad-fpp",
@@ -7618,6 +7657,7 @@
   "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8": "2026-12-02T20:29:54Z",
   "6cb2df34-d166-4211-979f-bea5007c758a": "2026-12-02T20:22:49Z",
   "9ef607b3-151e-4f01-8ac4-c40203260195": "2026-12-02T20:03:46Z",
-  "ca25feaa-4862-4e85-a90e-cac6a4e6a996": "2026-12-02T20:39:15Z"
+  "ca25feaa-4862-4e85-a90e-cac6a4e6a996": "2026-12-02T20:39:15Z",
+  "ecff10a9-66a6-4a3c-b144-a584cc9902b3": "2026-12-02T20:58:54Z"
  }
 }
