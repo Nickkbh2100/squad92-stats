@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:01:42.233Z",
+ "updatedAt": "2026-12-02T21:05:53.181Z",
  "profilesAt": "2026-12-02T19:01:42.228Z",
  "seasons": {
   "at": "2026-12-02T04:22:11.304Z",
@@ -17,6 +17,45 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8",
+     "at": "2026-12-02T20:29:54Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 139,
+     "k": 0,
+     "kn": 0,
+     "place": 23,
+     "lk": 0,
+     "t": 365
+    },
+    {
+     "id": "6cb2df34-d166-4211-979f-bea5007c758a",
+     "at": "2026-12-02T20:22:49Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 166,
+     "k": 1,
+     "kn": 1,
+     "place": 22,
+     "lk": 6,
+     "t": 260
+    },
+    {
+     "id": "9ef607b3-151e-4f01-8ac4-c40203260195",
+     "at": "2026-12-02T20:03:46Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 44,
+     "k": 0,
+     "kn": 0,
+     "place": 5,
+     "lk": 0,
+     "t": 798
+    },
     {
      "id": "64490a7d-9f72-4b8b-918b-e3cc8c89d5a7",
      "at": "2026-11-30T21:36:32Z",
@@ -4862,6 +4901,45 @@
    "name": "92Diamond",
    "games": [
     {
+     "id": "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8",
+     "at": "2026-12-02T20:29:54Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 23,
+     "lk": 0,
+     "t": 149
+    },
+    {
+     "id": "6cb2df34-d166-4211-979f-bea5007c758a",
+     "at": "2026-12-02T20:22:49Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 26,
+     "k": 0,
+     "kn": 0,
+     "place": 22,
+     "lk": 0,
+     "t": 260
+    },
+    {
+     "id": "9ef607b3-151e-4f01-8ac4-c40203260195",
+     "at": "2026-12-02T20:03:46Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 265,
+     "k": 0,
+     "kn": 1,
+     "place": 5,
+     "lk": 0,
+     "t": 995
+    },
+    {
      "id": "39ed916d-3b44-4f38-9552-37d20e699f6f",
      "at": "2026-12-02T09:14:31Z",
      "mode": "duo-fpp",
@@ -7497,6 +7575,9 @@
   "ebabc9f6-da2a-4127-9380-24dc1decd56c": "2026-12-01T12:40:00Z",
   "39ed916d-3b44-4f38-9552-37d20e699f6f": "2026-12-02T09:14:31Z",
   "e62ca2e5-6469-4be1-8231-18b5e17d3af1": "2026-12-02T08:28:05Z",
-  "615978c1-b06f-4cf3-aecc-3daeba40ff70": "2026-12-02T08:51:01Z"
+  "615978c1-b06f-4cf3-aecc-3daeba40ff70": "2026-12-02T08:51:01Z",
+  "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8": "2026-12-02T20:29:54Z",
+  "6cb2df34-d166-4211-979f-bea5007c758a": "2026-12-02T20:22:49Z",
+  "9ef607b3-151e-4f01-8ac4-c40203260195": "2026-12-02T20:03:46Z"
  }
 }

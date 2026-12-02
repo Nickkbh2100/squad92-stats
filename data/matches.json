@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:36:22.449Z",
+ "updatedAt": "2026-12-02T21:05:53.177Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,208 @@
   }
  ],
  "matches": [
+  {
+   "id": "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8",
+   "createdAt": "2026-12-02T20:29:54Z",
+   "map": "Baltic_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1579,
+   "teams": [
+    {
+     "rank": 23,
+     "won": false,
+     "players": [
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 138.9,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 365,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 23
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 149,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 23
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/02/20/57/fad62c1a-ee92-11f1-ba69-de3f8df6b3ae-telemetry.json",
+   "weapons": {
+    "92Diamond": {},
+    "Nick-kbh": {
+     "M24": [
+      139,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1
+   },
+   "replay": 1
+  },
+  {
+   "id": "6cb2df34-d166-4211-979f-bea5007c758a",
+   "createdAt": "2026-12-02T20:22:49Z",
+   "map": "Chimera_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1271,
+   "teams": [
+    {
+     "rank": 22,
+     "won": false,
+     "players": [
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 166.3,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 260,
+       "longestKill": 5.6,
+       "deathType": "byplayer",
+       "winPlace": 22
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 25.8,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 260,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 22
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/02/20/45/4b5796a3-ee91-11f1-8281-823ee27712d5-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "UMP9": [
+      26,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "Tommy Gun": [
+      125,
+      1,
+      1
+     ],
+     "Mini 14": [
+      42,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1
+   },
+   "replay": 1
+  },
+  {
+   "id": "9ef607b3-151e-4f01-8ac4-c40203260195",
+   "createdAt": "2026-12-02T20:03:46Z",
+   "map": "Chimera_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1230,
+   "teams": [
+    {
+     "rank": 5,
+     "won": false,
+     "players": [
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 44.3,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 798,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 5
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 264.7,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 995,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 5
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/02/20/25/846bb8b3-ee8e-11f1-bbae-1a583204ae56-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "M16A4": [
+      237,
+      1,
+      0
+     ],
+     "Frag Grenade": [
+      28,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "Mini 14": [
+      44,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "Nick-kbh": 1
+   },
+   "replay": 1
+  },
   {
    "id": "64490a7d-9f72-4b8b-918b-e3cc8c89d5a7",
    "createdAt": "2026-11-30T21:36:32Z",
@@ -8175,6 +8377,9 @@
   "ebabc9f6-da2a-4127-9380-24dc1decd56c": "2026-12-01T12:40:00Z",
   "39ed916d-3b44-4f38-9552-37d20e699f6f": "2026-12-02T09:14:31Z",
   "e62ca2e5-6469-4be1-8231-18b5e17d3af1": "2026-12-02T08:28:05Z",
-  "615978c1-b06f-4cf3-aecc-3daeba40ff70": "2026-12-02T08:51:01Z"
+  "615978c1-b06f-4cf3-aecc-3daeba40ff70": "2026-12-02T08:51:01Z",
+  "eb72fedd-a638-4b5a-9ec8-d98aa4793cd8": "2026-12-02T20:29:54Z",
+  "6cb2df34-d166-4211-979f-bea5007c758a": "2026-12-02T20:22:49Z",
+  "9ef607b3-151e-4f01-8ac4-c40203260195": "2026-12-02T20:03:46Z"
  }
 }
