@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T20:24:30.156Z",
+ "updatedAt": "2026-12-03T20:42:36.338Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,151 @@
   }
  ],
  "matches": [
+  {
+   "id": "b4e725b3-e8a7-42a7-9f2a-b490f5c12d82",
+   "createdAt": "2026-12-03T20:12:24Z",
+   "map": "Baltic_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1657,
+   "teams": [
+    {
+     "rank": 10,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 517.8,
+       "kills": 4,
+       "assists": 1,
+       "dbnos": 4,
+       "headshots": 2,
+       "revives": 0,
+       "timeSurvived": 1247,
+       "longestKill": 75.8,
+       "deathType": "byplayer",
+       "winPlace": 10
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 140.7,
+       "kills": 0,
+       "assists": 2,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 745,
+       "longestKill": 0,
+       "deathType": "byzone",
+       "winPlace": 10
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/03/20/41/edeceb04-ef59-11f1-882e-96d45b8382a4-telemetry.json",
+   "weapons": {
+    "Vykso": {
+     "VSS": [
+      79,
+      1,
+      1
+     ],
+     "Vector": [
+      46,
+      0,
+      1
+     ],
+     "UMP9": [
+      127,
+      1,
+      0
+     ],
+     "MP5K": [
+      227,
+      1,
+      2
+     ],
+     "Molotov Fire": [
+      16,
+      0,
+      0
+     ],
+     "Molotov Fire Damage": [
+      22,
+      1,
+      0
+     ]
+    },
+    "92EFFEKTEN": {
+     "Kar98k": [
+      141,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92EFFEKTEN": 2
+   },
+   "replay": 1
+  },
+  {
+   "id": "6a36240a-2582-43b2-b05e-5d1a3b12e3ff",
+   "createdAt": "2026-12-03T20:09:25Z",
+   "map": "Baltic_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1672,
+   "teams": [
+    {
+     "rank": 47,
+     "won": false,
+     "players": [
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 91,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 47
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 91,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 47
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/03/20/38/7ec0f56b-ef59-11f1-882e-96d45b8382a4-telemetry.json",
+   "weapons": {
+    "Vykso": {},
+    "92EFFEKTEN": {}
+   },
+   "revives": [],
+   "downs": {
+    "92EFFEKTEN": 1
+   },
+   "replay": 1
+  },
   {
    "id": "ecff10a9-66a6-4a3c-b144-a584cc9902b3",
    "createdAt": "2026-12-02T20:58:54Z",
@@ -8507,7 +8652,6 @@
   "9227da71-6e15-4a66-9b7f-d570e9fff8ee": "2026-11-17T07:39:44Z",
   "705998b9-05ee-41e7-911d-28e8634eda83": "2026-11-17T07:24:29Z",
   "910ed122-abb5-4e5f-b016-6a0e7cbfc4d3": "2026-11-17T07:03:21Z",
-  "c3e0a33d-31bb-4792-8d4a-3c274e9deda9": "2026-11-03T20:37:42Z",
   "ceffcf72-3b05-453c-995c-ccef7c52b8bb": "2026-11-17T06:45:42Z",
   "8f96e0fd-f62c-40bf-a070-d27a968f26ba": "2026-11-16T09:37:21Z",
   "c0ef5e8d-8bef-4795-9b1e-97eef600e7a3": "2026-11-16T09:24:00Z",
@@ -8596,6 +8740,8 @@
   "61e4210b-c584-4fcd-aa2a-5895671d18ff": "2026-12-03T07:00:59Z",
   "7c97cedb-1c85-4d77-8417-b31313076457": "2026-12-03T07:15:01Z",
   "f1b7ab7e-382b-4153-8d55-94feb94a78af": "2026-12-03T07:48:18Z",
-  "0b30dc79-60aa-44bc-9c2f-792a5c22b8d2": "2026-12-03T07:23:13Z"
+  "0b30dc79-60aa-44bc-9c2f-792a5c22b8d2": "2026-12-03T07:23:13Z",
+  "b4e725b3-e8a7-42a7-9f2a-b490f5c12d82": "2026-12-03T20:12:24Z",
+  "6a36240a-2582-43b2-b05e-5d1a3b12e3ff": "2026-12-03T20:09:25Z"
  }
 }
