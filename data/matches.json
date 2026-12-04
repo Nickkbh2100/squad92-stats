@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:06:12.799Z",
+ "updatedAt": "2026-12-04T22:24:15.419Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,88 @@
   }
  ],
  "matches": [
+  {
+   "id": "d7af2b91-5a07-4023-bea0-1e059e909c27",
+   "createdAt": "2026-12-04T21:54:12Z",
+   "map": "Chimera_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1180,
+   "teams": [
+    {
+     "rank": 10,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 421.6,
+       "kills": 2,
+       "assists": 1,
+       "dbnos": 2,
+       "headshots": 2,
+       "revives": 0,
+       "timeSurvived": 430,
+       "longestKill": 28.4,
+       "deathType": "byplayer",
+       "winPlace": 10
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 81,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 10
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 144.5,
+       "kills": 2,
+       "assists": 0,
+       "dbnos": 2,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 271,
+       "longestKill": 11.4,
+       "deathType": "byplayer",
+       "winPlace": 10
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/04/22/15/3fe89146-f030-11f1-80de-ae3ade858ce5-telemetry.json",
+   "weapons": {
+    "92Diamond": {},
+    "Vykso": {
+     "Micro Uzi": [
+      422,
+      2,
+      2
+     ]
+    },
+    "Nick-kbh": {
+     "S12K": [
+      145,
+      2,
+      2
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1,
+    "Nick-kbh": 1
+   },
+   "replay": 1
+  },
   {
    "id": "257e4419-38b5-4165-9919-96c7aa27f033",
    "createdAt": "2026-12-04T21:32:45Z",
@@ -9621,6 +9703,7 @@
   "2fc758ee-e620-4f70-a500-4be425b04310": "2026-12-04T20:24:19Z",
   "4da961d6-55b0-4b9d-92ac-c5fa111ec5d8": "2026-12-04T20:53:32Z",
   "f50c21ff-7d44-4023-8504-64f223434009": "2026-12-04T21:08:11Z",
-  "257e4419-38b5-4165-9919-96c7aa27f033": "2026-12-04T21:32:45Z"
+  "257e4419-38b5-4165-9919-96c7aa27f033": "2026-12-04T21:32:45Z",
+  "d7af2b91-5a07-4023-bea0-1e059e909c27": "2026-12-04T21:54:12Z"
  }
 }
