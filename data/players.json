@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T21:11:31.223Z",
+ "updatedAt": "2026-12-04T21:29:45.926Z",
  "profilesAt": "2026-12-04T19:32:05.902Z",
  "seasons": {
   "at": "2026-12-04T13:27:14.117Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "4da961d6-55b0-4b9d-92ac-c5fa111ec5d8",
+     "at": "2026-12-04T20:53:32Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Desert_Main",
+     "dmg": 88,
+     "k": 0,
+     "kn": 0,
+     "place": 20,
+     "lk": 0,
+     "t": 673
+    },
     {
      "id": "2fc758ee-e620-4f70-a500-4be425b04310",
      "at": "2026-12-04T20:24:19Z",
@@ -1640,6 +1653,19 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "4da961d6-55b0-4b9d-92ac-c5fa111ec5d8",
+     "at": "2026-12-04T20:53:32Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Desert_Main",
+     "dmg": 118,
+     "k": 0,
+     "kn": 1,
+     "place": 20,
+     "lk": 0,
+     "t": 667
+    },
     {
      "id": "1e504f98-d394-4fd7-a48a-d43eb87c7783",
      "at": "2026-12-03T21:23:53Z",
@@ -3309,6 +3335,19 @@
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
    "name": "92EFFEKTEN",
    "games": [
+    {
+     "id": "4da961d6-55b0-4b9d-92ac-c5fa111ec5d8",
+     "at": "2026-12-04T20:53:32Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Desert_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 20,
+     "lk": 0,
+     "t": 673
+    },
     {
      "id": "2fc758ee-e620-4f70-a500-4be425b04310",
      "at": "2026-12-04T20:24:19Z",
@@ -5160,6 +5199,19 @@
   "account.2b7c5c7edded414fb1031fece86cda59": {
    "name": "92Diamond",
    "games": [
+    {
+     "id": "4da961d6-55b0-4b9d-92ac-c5fa111ec5d8",
+     "at": "2026-12-04T20:53:32Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Desert_Main",
+     "dmg": 166,
+     "k": 1,
+     "kn": 1,
+     "place": 20,
+     "lk": 8,
+     "t": 669
+    },
     {
      "id": "2fc758ee-e620-4f70-a500-4be425b04310",
      "at": "2026-12-04T20:24:19Z",
@@ -7965,6 +8017,7 @@
   "c339f3c7-fe01-46e7-94fa-720bdf72e9b9": "2026-12-03T21:08:23Z",
   "1e504f98-d394-4fd7-a48a-d43eb87c7783": "2026-12-03T21:23:53Z",
   "31d7f08e-46b8-42e0-b896-849e95f2f013": "2026-12-04T20:10:42Z",
-  "2fc758ee-e620-4f70-a500-4be425b04310": "2026-12-04T20:24:19Z"
+  "2fc758ee-e620-4f70-a500-4be425b04310": "2026-12-04T20:24:19Z",
+  "4da961d6-55b0-4b9d-92ac-c5fa111ec5d8": "2026-12-04T20:53:32Z"
  }
 }
