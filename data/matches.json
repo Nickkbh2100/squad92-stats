@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T20:44:25.800Z",
+ "updatedAt": "2026-12-04T20:53:28.559Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,119 @@
   }
  ],
  "matches": [
+  {
+   "id": "2fc758ee-e620-4f70-a500-4be425b04310",
+   "createdAt": "2026-12-04T20:24:19Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1886,
+   "teams": [
+    {
+     "rank": 3,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 265.5,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 1,
+       "revives": 0,
+       "timeSurvived": 1223,
+       "longestKill": 211.8,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 834.4,
+       "kills": 3,
+       "assists": 2,
+       "dbnos": 4,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 1614,
+       "longestKill": 242.5,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 530.7,
+       "kills": 7,
+       "assists": 1,
+       "dbnos": 4,
+       "headshots": 3,
+       "revives": 0,
+       "timeSurvived": 1614,
+       "longestKill": 264.1,
+       "deathType": "byplayer",
+       "winPlace": 3
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/04/20/52/9fd6a743-f024-11f1-80de-ae3ade858ce5-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "Kar98k": [
+      265,
+      1,
+      1
+     ]
+    },
+    "Nick-kbh": {
+     "Mk12": [
+      577,
+      3,
+      2
+     ],
+     "ACE32": [
+      113,
+      0,
+      0
+     ],
+     "Frag Grenade": [
+      8,
+      0,
+      0
+     ],
+     "M416": [
+      137,
+      1,
+      1
+     ]
+    },
+    "92EFFEKTEN": {
+     "Kar98k": [
+      332,
+      3,
+      4
+     ],
+     "UMP9": [
+      199,
+      1,
+      3
+     ]
+    }
+   },
+   "revives": [
+    [
+     "Nick-kbh",
+     "92Diamond"
+    ]
+   ],
+   "downs": {
+    "92Diamond": 3,
+    "Nick-kbh": 1
+   },
+   "replay": 1
+  },
   {
    "id": "1e504f98-d394-4fd7-a48a-d43eb87c7783",
    "createdAt": "2026-12-03T21:23:53Z",
@@ -9099,6 +9212,7 @@
   "1ed51e60-be1c-4946-918a-942690815824": "2026-12-03T20:35:38Z",
   "c339f3c7-fe01-46e7-94fa-720bdf72e9b9": "2026-12-03T21:08:23Z",
   "1e504f98-d394-4fd7-a48a-d43eb87c7783": "2026-12-03T21:23:53Z",
-  "31d7f08e-46b8-42e0-b896-849e95f2f013": "2026-12-04T20:10:42Z"
+  "31d7f08e-46b8-42e0-b896-849e95f2f013": "2026-12-04T20:10:42Z",
+  "2fc758ee-e620-4f70-a500-4be425b04310": "2026-12-04T20:24:19Z"
  }
 }
