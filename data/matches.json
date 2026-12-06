@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:04:12.047Z",
+ "updatedAt": "2026-12-06T20:41:22.993Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,147 @@
   }
  ],
  "matches": [
+  {
+   "id": "4fa5ff83-e484-4a8b-a043-0855b0ad2e37",
+   "createdAt": "2026-12-06T20:04:29Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1722,
+   "teams": [
+    {
+     "rank": 9,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 157.5,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 1,
+       "revives": 0,
+       "timeSurvived": 1150,
+       "longestKill": 22.3,
+       "deathType": "byplayer",
+       "winPlace": 9
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 155.2,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 1,
+       "revives": 0,
+       "timeSurvived": 751,
+       "longestKill": 160.7,
+       "deathType": "byplayer",
+       "winPlace": 9
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 140.9,
+       "kills": 0,
+       "assists": 1,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 1150,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 9
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 137.3,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 911,
+       "longestKill": 5.7,
+       "deathType": "byplayer",
+       "winPlace": 9
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/06/20/33/5c5bb470-f1b4-11f1-bbae-1a583204ae56-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "M249": [
+      36,
+      0,
+      1
+     ],
+     "Kar98k": [
+      122,
+      1,
+      0
+     ]
+    },
+    "Vykso": {
+     "Køretøj": [
+      92,
+      1,
+      1
+     ],
+     "VSS": [
+      24,
+      0,
+      0
+     ],
+     "MP5K": [
+      21,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "ACE32": [
+      49,
+      0,
+      0
+     ],
+     "Dragunov": [
+      106,
+      1,
+      1
+     ]
+    },
+    "92EFFEKTEN": {
+     "SKS": [
+      100,
+      0,
+      0
+     ],
+     "Tommy Gun": [
+      41,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [
+    [
+     "92EFFEKTEN",
+     "92Diamond"
+    ]
+   ],
+   "downs": {
+    "92Diamond": 1,
+    "Nick-kbh": 1,
+    "Vykso": 1,
+    "92EFFEKTEN": 1
+   },
+   "replay": 1
+  },
   {
    "id": "0bc93b10-2c92-4325-a757-f8feda894e77",
    "createdAt": "2026-12-04T22:17:39Z",
@@ -9849,6 +9990,7 @@
   "257e4419-38b5-4165-9919-96c7aa27f033": "2026-12-04T21:32:45Z",
   "d7af2b91-5a07-4023-bea0-1e059e909c27": "2026-12-04T21:54:12Z",
   "bf941046-49a0-41bf-9d53-d87bf62918cb": "2026-12-04T22:03:14Z",
-  "0bc93b10-2c92-4325-a757-f8feda894e77": "2026-12-04T22:17:39Z"
+  "0bc93b10-2c92-4325-a757-f8feda894e77": "2026-12-04T22:17:39Z",
+  "4fa5ff83-e484-4a8b-a043-0855b0ad2e37": "2026-12-06T20:04:29Z"
  }
 }
