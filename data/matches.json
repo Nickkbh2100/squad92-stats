@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T21:29:27.084Z",
+ "updatedAt": "2026-12-07T21:38:31.290Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,172 @@
   }
  ],
  "matches": [
+  {
+   "id": "bd4e5680-3fd3-4728-ab5e-5f37bf21a911",
+   "createdAt": "2026-12-07T21:09:09Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1617,
+   "teams": [
+    {
+     "rank": 2,
+     "won": false,
+     "players": [
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 128.9,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 1538,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 2
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 387,
+       "kills": 0,
+       "assists": 2,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 755,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 2
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 704,
+       "kills": 3,
+       "assists": 0,
+       "dbnos": 2,
+       "headshots": 0,
+       "revives": 3,
+       "timeSurvived": 1614,
+       "longestKill": 40.9,
+       "deathType": "byplayer",
+       "winPlace": 2
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 338.2,
+       "kills": 1,
+       "assists": 1,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 1577,
+       "longestKill": 9.8,
+       "deathType": "byplayer",
+       "winPlace": 2
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/07/21/37/60fb5a17-f286-11f1-9a43-f2273afd4d61-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "M24": [
+      260,
+      0,
+      0
+     ],
+     "MP5K": [
+      60,
+      1,
+      1
+     ],
+     "Frag Grenade": [
+      18,
+      0,
+      0
+     ]
+    },
+    "Vykso": {
+     "VSS": [
+      50,
+      0,
+      0
+     ],
+     "Micro Uzi": [
+      244,
+      2,
+      3
+     ],
+     "M416": [
+      81,
+      0,
+      0
+     ],
+     "M24": [
+      329,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "M24": [
+      202,
+      0,
+      0
+     ],
+     "M416": [
+      131,
+      0,
+      0
+     ],
+     "Frag Grenade": [
+      53,
+      0,
+      0
+     ]
+    },
+    "92EFFEKTEN": {
+     "Kar98k": [
+      129,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [
+    [
+     "92Diamond",
+     "92EFFEKTEN"
+    ],
+    [
+     "Vykso",
+     "92Diamond"
+    ],
+    [
+     "92EFFEKTEN",
+     "92Diamond"
+    ],
+    [
+     "Vykso",
+     "92EFFEKTEN"
+    ],
+    [
+     "Vykso",
+     "92EFFEKTEN"
+    ]
+   ],
+   "downs": {
+    "92EFFEKTEN": 4,
+    "Nick-kbh": 1,
+    "92Diamond": 3
+   },
+   "replay": 1
+  },
   {
    "id": "3521be41-e250-46ac-b05a-9b8176ef09ee",
    "createdAt": "2026-12-07T21:00:06Z",
@@ -10501,7 +10667,6 @@
   "2c5b04bf-721e-48ef-8bf0-7fd1538681ed": "2026-11-07T21:44:16Z",
   "e53af266-4a1d-4951-abfc-30f6d2029835": "2026-11-07T22:14:08Z",
   "58e21f30-3d44-4e58-9823-c96ea75e85f6": "2026-11-07T21:58:23Z",
-  "dbef4c7a-16d0-4f03-897a-db7f98ebc767": "2026-11-07T21:38:17Z",
   "d75083fa-cceb-49d4-b861-85836a831576": "2026-11-17T08:07:29Z",
   "9227da71-6e15-4a66-9b7f-d570e9fff8ee": "2026-11-17T07:39:44Z",
   "705998b9-05ee-41e7-911d-28e8634eda83": "2026-11-17T07:24:29Z",
@@ -10607,6 +10772,7 @@
   "439e9a93-639d-4331-9e95-f705bc4f6096": "2026-12-06T20:56:41Z",
   "e8bad002-ec8a-4fcd-8e82-bc59a3dbe3d5": "2026-12-06T21:11:20Z",
   "abd8e74e-9902-42ee-9f97-2baa1b582999": "2026-12-07T20:55:06Z",
-  "3521be41-e250-46ac-b05a-9b8176ef09ee": "2026-12-07T21:00:06Z"
+  "3521be41-e250-46ac-b05a-9b8176ef09ee": "2026-12-07T21:00:06Z",
+  "bd4e5680-3fd3-4728-ab5e-5f37bf21a911": "2026-12-07T21:09:09Z"
  }
 }
