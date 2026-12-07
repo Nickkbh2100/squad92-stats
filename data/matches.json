@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T21:44:54.510Z",
+ "updatedAt": "2026-12-07T21:20:11.555Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,103 @@
   }
  ],
  "matches": [
+  {
+   "id": "abd8e74e-9902-42ee-9f97-2baa1b582999",
+   "createdAt": "2026-12-07T20:55:06Z",
+   "map": "Chimera_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1161,
+   "teams": [
+    {
+     "rank": 12,
+     "won": false,
+     "players": [
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 139.6,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 166,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 12
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 171,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 12
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 154,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 12
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 171,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 12
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/07/21/15/53338c0a-f283-11f1-82e9-527f6bd8c6eb-telemetry.json",
+   "weapons": {
+    "92Diamond": {},
+    "Vykso": {},
+    "Nick-kbh": {
+     "M416": [
+      140,
+      0,
+      0
+     ]
+    },
+    "92EFFEKTEN": {}
+   },
+   "revives": [
+    [
+     "Vykso",
+     "Nick-kbh"
+    ]
+   ],
+   "downs": {
+    "Nick-kbh": 2,
+    "Vykso": 1,
+    "92EFFEKTEN": 1
+   },
+   "replay": 1
+  },
   {
    "id": "e8bad002-ec8a-4fcd-8e82-bc59a3dbe3d5",
    "createdAt": "2026-12-06T21:11:20Z",
@@ -10384,6 +10481,7 @@
   "4fa5ff83-e484-4a8b-a043-0855b0ad2e37": "2026-12-06T20:04:29Z",
   "597b4999-509d-4fce-8cb6-6c68bc9e0820": "2026-12-06T20:25:57Z",
   "439e9a93-639d-4331-9e95-f705bc4f6096": "2026-12-06T20:56:41Z",
-  "e8bad002-ec8a-4fcd-8e82-bc59a3dbe3d5": "2026-12-06T21:11:20Z"
+  "e8bad002-ec8a-4fcd-8e82-bc59a3dbe3d5": "2026-12-06T21:11:20Z",
+  "abd8e74e-9902-42ee-9f97-2baa1b582999": "2026-12-07T20:55:06Z"
  }
 }
