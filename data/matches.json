@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T21:03:12.449Z",
+ "updatedAt": "2026-12-09T20:40:50.001Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,142 @@
   }
  ],
  "matches": [
+  {
+   "id": "0421074b-1fc8-415b-8ac5-126d0b52b2bc",
+   "createdAt": "2026-12-09T20:11:07Z",
+   "map": "DihorOtok_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1626,
+   "teams": [
+    {
+     "rank": 32,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 14.1,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 262,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 32
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 109.9,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 270,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 32
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/09/20/39/9a2dd586-f410-11f1-a2b3-1ac2cbec9dc0-telemetry.json",
+   "weapons": {
+    "Vykso": {
+     "S1897": [
+      14,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "Panzerfaust Projectile": [
+      94,
+      0,
+      0
+     ],
+     "S12K": [
+      16,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "Vykso": 1
+   },
+   "replay": 1
+  },
+  {
+   "id": "53bb5493-4f65-476f-92a5-2e46709239a1",
+   "createdAt": "2026-12-09T20:06:32Z",
+   "map": "Baltic_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1695,
+   "teams": [
+    {
+     "rank": 48,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 160,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 1,
+       "timeSurvived": 140,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 48
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 140,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 48
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/09/20/36/2a4f4fb7-f410-11f1-86d2-22cd485e7db9-telemetry.json",
+   "weapons": {
+    "Nick-kbh": {},
+    "Vykso": {
+     "RPD": [
+      160,
+      1,
+      0
+     ]
+    }
+   },
+   "revives": [
+    [
+     "Vykso",
+     "Nick-kbh"
+    ]
+   ],
+   "downs": {
+    "Nick-kbh": 2
+   },
+   "replay": 1
+  },
   {
    "id": "ccece141-05de-494f-a21a-7f0309a6b776",
    "createdAt": "2026-12-07T22:15:39Z",
@@ -11111,6 +11247,8 @@
   "312a5de2-2545-4795-824e-e52c322e59b7": "2026-12-07T22:01:17Z",
   "ccece141-05de-494f-a21a-7f0309a6b776": "2026-12-07T22:15:39Z",
   "f23f3e0e-1ccc-40b6-9a9b-398fddc060e4": "2026-12-08T06:42:29Z",
-  "da610431-6dcf-4809-a5fc-9d7392ba4dd1": "2026-12-08T07:00:01Z"
+  "da610431-6dcf-4809-a5fc-9d7392ba4dd1": "2026-12-08T07:00:01Z",
+  "0421074b-1fc8-415b-8ac5-126d0b52b2bc": "2026-12-09T20:11:07Z",
+  "53bb5493-4f65-476f-92a5-2e46709239a1": "2026-12-09T20:06:32Z"
  }
 }
