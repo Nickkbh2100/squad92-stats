@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T21:28:00.743Z",
+ "updatedAt": "2026-12-14T21:37:03.163Z",
  "profilesAt": "2026-12-14T18:21:59.565Z",
  "seasons": {
   "at": "2026-12-14T18:20:59.053Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
+     "at": "2026-12-14T21:04:05Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 74,
+     "k": 1,
+     "kn": 1,
+     "place": 4,
+     "lk": 303,
+     "t": 742
+    },
     {
      "id": "af16e755-989e-4870-9351-b5e92c20fe76",
      "at": "2026-12-14T20:36:05Z",
@@ -2017,6 +2030,19 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
+     "at": "2026-12-14T21:04:05Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 199,
+     "k": 0,
+     "kn": 1,
+     "place": 4,
+     "lk": 0,
+     "t": 1418
+    },
     {
      "id": "af16e755-989e-4870-9351-b5e92c20fe76",
      "at": "2026-12-14T20:36:05Z",
@@ -4063,6 +4089,19 @@
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
    "name": "92EFFEKTEN",
    "games": [
+    {
+     "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
+     "at": "2026-12-14T21:04:05Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 279,
+     "k": 3,
+     "kn": 3,
+     "place": 4,
+     "lk": 413,
+     "t": 1418
+    },
     {
      "id": "af16e755-989e-4870-9351-b5e92c20fe76",
      "at": "2026-12-14T20:36:05Z",
@@ -6200,6 +6239,19 @@
   "account.2b7c5c7edded414fb1031fece86cda59": {
    "name": "92Diamond",
    "games": [
+    {
+     "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
+     "at": "2026-12-14T21:04:05Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 344,
+     "k": 1,
+     "kn": 1,
+     "place": 4,
+     "lk": 206,
+     "t": 1413
+    },
     {
      "id": "af16e755-989e-4870-9351-b5e92c20fe76",
      "at": "2026-12-14T20:36:05Z",
@@ -9389,6 +9441,7 @@
   "b95c5767-c877-4210-bd16-6336c09f8bc1": "2026-12-14T19:32:37Z",
   "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48": "2026-12-14T20:03:08Z",
   "3a6ef049-7bd3-456f-a651-df8dc6fe0a49": "2026-12-14T20:28:50Z",
-  "af16e755-989e-4870-9351-b5e92c20fe76": "2026-12-14T20:36:05Z"
+  "af16e755-989e-4870-9351-b5e92c20fe76": "2026-12-14T20:36:05Z",
+  "7cf7cec2-492a-4426-904e-bf5a193f8339": "2026-12-14T21:04:05Z"
  }
 }
