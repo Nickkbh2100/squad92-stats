@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T20:42:38.590Z",
+ "updatedAt": "2026-12-14T21:00:43.285Z",
  "profilesAt": "2026-12-14T18:21:59.565Z",
  "seasons": {
   "at": "2026-12-14T18:20:59.053Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "3a6ef049-7bd3-456f-a651-df8dc6fe0a49",
+     "at": "2026-12-14T20:28:50Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "DihorOtok_Main",
+     "dmg": 180,
+     "k": 0,
+     "kn": 0,
+     "place": 22,
+     "lk": 0,
+     "t": 269
+    },
     {
      "id": "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48",
      "at": "2026-12-14T20:03:08Z",
@@ -1991,6 +2004,19 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "3a6ef049-7bd3-456f-a651-df8dc6fe0a49",
+     "at": "2026-12-14T20:28:50Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "DihorOtok_Main",
+     "dmg": 10,
+     "k": 0,
+     "kn": 1,
+     "place": 22,
+     "lk": 0,
+     "t": 269
+    },
     {
      "id": "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48",
      "at": "2026-12-14T20:03:08Z",
@@ -4011,6 +4037,19 @@
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
    "name": "92EFFEKTEN",
    "games": [
+    {
+     "id": "3a6ef049-7bd3-456f-a651-df8dc6fe0a49",
+     "at": "2026-12-14T20:28:50Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "DihorOtok_Main",
+     "dmg": 100,
+     "k": 0,
+     "kn": 1,
+     "place": 22,
+     "lk": 0,
+     "t": 269
+    },
     {
      "id": "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48",
      "at": "2026-12-14T20:03:08Z",
@@ -6122,6 +6161,19 @@
   "account.2b7c5c7edded414fb1031fece86cda59": {
    "name": "92Diamond",
    "games": [
+    {
+     "id": "3a6ef049-7bd3-456f-a651-df8dc6fe0a49",
+     "at": "2026-12-14T20:28:50Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "DihorOtok_Main",
+     "dmg": 13,
+     "k": 0,
+     "kn": 1,
+     "place": 22,
+     "lk": 0,
+     "t": 220
+    },
     {
      "id": "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48",
      "at": "2026-12-14T20:03:08Z",
@@ -9168,8 +9220,6 @@
   "92dcb478-d6e0-46cd-8b88-45ee0fa6732b": "2026-11-14T21:27:41Z",
   "d2b9ba71-9f0d-4b8c-becf-a4ecddc37cad": "2026-11-16T20:28:53Z",
   "79179dfa-f8ac-4f6f-87f1-c172165e9d18": "2026-11-14T21:16:21Z",
-  "abc749ea-6e18-4daa-98a3-13f640c03167": "2026-11-14T20:59:25Z",
-  "567d469a-0fb0-4de8-b7fe-cbb1a14b6b59": "2026-11-14T20:54:23Z",
   "a10fb6cb-404b-4f63-aec5-f9dcdbaa69d3": "2026-11-14T21:06:07Z",
   "8f030a8f-69ae-405a-8646-23dd633d19b6": "2026-11-16T21:20:20Z",
   "df710917-a9aa-4cc2-b7c1-b04568639c68": "2026-11-16T20:20:52Z",
@@ -9288,6 +9338,7 @@
   "cff46562-045c-405c-83bf-80ce0e894ba7": "2026-12-14T08:24:48Z",
   "12949eb3-aabc-42cf-9ebe-5d76c1104379": "2026-12-14T19:53:09Z",
   "b95c5767-c877-4210-bd16-6336c09f8bc1": "2026-12-14T19:32:37Z",
-  "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48": "2026-12-14T20:03:08Z"
+  "dbcb7ecc-f4fc-487a-8b40-1044bc56ab48": "2026-12-14T20:03:08Z",
+  "3a6ef049-7bd3-456f-a651-df8dc6fe0a49": "2026-12-14T20:28:50Z"
  }
 }
