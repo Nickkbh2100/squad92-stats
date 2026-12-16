@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T21:27:14.015Z",
+ "updatedAt": "2026-12-16T21:45:17.260Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,133 @@
   }
  ],
  "matches": [
+  {
+   "id": "ecdc67eb-769b-458e-9b9d-c48b1f239b27",
+   "createdAt": "2026-12-16T21:07:52Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1748,
+   "teams": [
+    {
+     "rank": 11,
+     "won": false,
+     "players": [
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 482.6,
+       "kills": 3,
+       "assists": 0,
+       "dbnos": 2,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 1062,
+       "longestKill": 242.6,
+       "deathType": "byplayer",
+       "winPlace": 11
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 285.4,
+       "kills": 1,
+       "assists": 2,
+       "dbnos": 1,
+       "headshots": 1,
+       "revives": 0,
+       "timeSurvived": 1062,
+       "longestKill": 59.6,
+       "deathType": "byplayer",
+       "winPlace": 11
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 117.6,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 3,
+       "timeSurvived": 1062,
+       "longestKill": 196,
+       "deathType": "byplayer",
+       "winPlace": 11
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/16/21/36/d0c2360c-f998-11f1-9104-826a67f4a594-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "R1895": [
+      169,
+      1,
+      1
+     ],
+     "Dragunov": [
+      98,
+      0,
+      0
+     ],
+     "MP5K": [
+      18,
+      0,
+      0
+     ]
+    },
+    "Nick-kbh": {
+     "Mini 14": [
+      118,
+      0,
+      1
+     ]
+    },
+    "92EFFEKTEN": {
+     "Mini 14": [
+      162,
+      1,
+      1
+     ],
+     "Beryl": [
+      69,
+      1,
+      2
+     ],
+     "SLR": [
+      201,
+      0,
+      0
+     ],
+     "M416": [
+      50,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [
+    [
+     "Nick-kbh",
+     "92EFFEKTEN"
+    ],
+    [
+     "Nick-kbh",
+     "92EFFEKTEN"
+    ],
+    [
+     "Nick-kbh",
+     "92Diamond"
+    ]
+   ],
+   "downs": {
+    "92EFFEKTEN": 2,
+    "92Diamond": 2,
+    "Nick-kbh": 1
+   },
+   "replay": 1
+  },
   {
    "id": "f2d3bf65-271a-46af-99c4-a1af9edcc77d",
    "createdAt": "2026-12-16T20:52:03Z",
@@ -12789,6 +12916,7 @@
   "37b5fe9b-4360-4c1a-b274-7f28f8ab6141": "2026-12-15T07:34:26Z",
   "36756409-cf3b-4206-b9a0-678d9a41b41e": "2026-12-16T08:38:09Z",
   "939c9326-5102-40bc-becc-5a802abac760": "2026-12-16T08:20:12Z",
-  "f2d3bf65-271a-46af-99c4-a1af9edcc77d": "2026-12-16T20:52:03Z"
+  "f2d3bf65-271a-46af-99c4-a1af9edcc77d": "2026-12-16T20:52:03Z",
+  "ecdc67eb-769b-458e-9b9d-c48b1f239b27": "2026-12-16T21:07:52Z"
  }
 }
