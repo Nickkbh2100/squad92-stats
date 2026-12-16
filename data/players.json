@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T21:00:07.977Z",
+ "updatedAt": "2026-12-16T21:18:12.124Z",
  "profilesAt": "2026-12-16T21:00:07.968Z",
  "seasons": {
   "at": "2026-12-15T21:44:50.544Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "f2d3bf65-271a-46af-99c4-a1af9edcc77d",
+     "at": "2026-12-16T20:52:03Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 305,
+     "k": 2,
+     "kn": 1,
+     "place": 5,
+     "lk": 53,
+     "t": 808
+    },
     {
      "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
      "at": "2026-12-14T21:04:05Z",
@@ -4090,6 +4103,19 @@
    "name": "92EFFEKTEN",
    "games": [
     {
+     "id": "f2d3bf65-271a-46af-99c4-a1af9edcc77d",
+     "at": "2026-12-16T20:52:03Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 5,
+     "lk": 0,
+     "t": 616
+    },
+    {
      "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
      "at": "2026-12-14T21:04:05Z",
      "mode": "squad-fpp",
@@ -6239,6 +6265,19 @@
   "account.2b7c5c7edded414fb1031fece86cda59": {
    "name": "92Diamond",
    "games": [
+    {
+     "id": "f2d3bf65-271a-46af-99c4-a1af9edcc77d",
+     "at": "2026-12-16T20:52:03Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 155,
+     "k": 0,
+     "kn": 1,
+     "place": 5,
+     "lk": 0,
+     "t": 754
+    },
     {
      "id": "36756409-cf3b-4206-b9a0-678d9a41b41e",
      "at": "2026-12-16T08:38:09Z",
@@ -9526,6 +9565,7 @@
   "33acd1a8-d86f-4c14-aa64-8418de6ef666": "2026-12-15T08:01:35Z",
   "37b5fe9b-4360-4c1a-b274-7f28f8ab6141": "2026-12-15T07:34:26Z",
   "36756409-cf3b-4206-b9a0-678d9a41b41e": "2026-12-16T08:38:09Z",
-  "939c9326-5102-40bc-becc-5a802abac760": "2026-12-16T08:20:12Z"
+  "939c9326-5102-40bc-becc-5a802abac760": "2026-12-16T08:20:12Z",
+  "f2d3bf65-271a-46af-99c4-a1af9edcc77d": "2026-12-16T20:52:03Z"
  }
 }
