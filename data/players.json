@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-15T21:54:54.815Z",
- "profilesAt": "2026-12-15T21:45:52.001Z",
+ "updatedAt": "2026-12-16T11:42:10.726Z",
+ "profilesAt": "2026-12-16T11:42:10.718Z",
  "seasons": {
   "at": "2026-12-15T21:44:50.544Z",
   "current": "division.bro.official.pc-2018-44",
@@ -6240,6 +6240,32 @@
    "name": "92Diamond",
    "games": [
     {
+     "id": "36756409-cf3b-4206-b9a0-678d9a41b41e",
+     "at": "2026-12-16T08:38:09Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Kiki_Main",
+     "dmg": 777,
+     "k": 9,
+     "kn": 3,
+     "place": 17,
+     "lk": 318,
+     "t": 1148
+    },
+    {
+     "id": "939c9326-5102-40bc-becc-5a802abac760",
+     "at": "2026-12-16T08:20:12Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 732,
+     "k": 7,
+     "kn": 4,
+     "place": 4,
+     "lk": 149,
+     "t": 916
+    },
+    {
      "id": "33acd1a8-d86f-4c14-aa64-8418de6ef666",
      "at": "2026-12-15T08:01:35Z",
      "mode": "duo-fpp",
@@ -8334,32 +8360,32 @@
     }
    ],
    "lifetime": {
-    "rounds": 5874,
+    "rounds": 5876,
     "wins": 284,
-    "top10s": 2059,
-    "kills": 6236,
-    "damage": 892334.4,
+    "top10s": 2060,
+    "kills": 6252,
+    "damage": 893843,
     "headshots": 1546,
-    "dbnos": 3654,
-    "assists": 1364,
-    "revives": 1257,
-    "seconds": 4519726.3,
+    "dbnos": 3661,
+    "assists": 1365,
+    "revives": 1259,
+    "seconds": 4521790.3,
     "longestKill": 666,
     "roundMostKills": 27,
-    "walkKm": 6601.8,
-    "rideKm": 8100.3
+    "walkKm": 6606.7,
+    "rideKm": 8102.9
    },
    "weapons": [
     {
      "id": "Item_Weapon_MP5K_C",
      "name": "MP5K",
-     "kills": 652,
-     "damage": 72826,
-     "headshots": 296,
-     "knocks": 331,
+     "kills": 659,
+     "damage": 73601,
+     "headshots": 300,
+     "knocks": 333,
      "longestKill": 85,
      "mostKillsInAGame": 13,
-     "level": 36
+     "level": 39
     },
     {
      "id": "Item_Weapon_Kar98k_C",
@@ -8483,6 +8509,17 @@
      "level": 87
     },
     {
+     "id": "Item_Weapon_M16A4_C",
+     "name": "M16A4",
+     "kills": 145,
+     "damage": 20860,
+     "headshots": 104,
+     "knocks": 79,
+     "longestKill": 422,
+     "mostKillsInAGame": 9,
+     "level": 78
+    },
+    {
      "id": "Item_Weapon_SKS_C",
      "name": "SKS",
      "kills": 144,
@@ -8492,17 +8529,6 @@
      "longestKill": 534,
      "mostKillsInAGame": 12,
      "level": 14
-    },
-    {
-     "id": "Item_Weapon_M16A4_C",
-     "name": "M16A4",
-     "kills": 136,
-     "damage": 20217,
-     "headshots": 104,
-     "knocks": 74,
-     "longestKill": 422,
-     "mostKillsInAGame": 9,
-     "level": 77
     },
     {
      "id": "Item_Weapon_AUG_C",
@@ -8706,7 +8732,7 @@
      "id": "Item_Weapon_L6_C",
      "name": "Lynx AMR",
      "kills": 29,
-     "damage": 4293,
+     "damage": 4385,
      "headshots": 14,
      "knocks": 16,
      "longestKill": 331,
@@ -8968,20 +8994,20 @@
     }
    ],
    "year": {
-    "rounds": 1417,
+    "rounds": 1419,
     "wins": 104,
-    "top10s": 586,
-    "kills": 2340,
-    "damage": 318739.3,
+    "top10s": 587,
+    "kills": 2356,
+    "damage": 320247.9,
     "headshots": 579,
-    "dbnos": 1510,
-    "assists": 459,
-    "revives": 301,
-    "seconds": 1154411,
+    "dbnos": 1517,
+    "assists": 460,
+    "revives": 303,
+    "seconds": 1156475,
     "longestKill": 558,
     "roundMostKills": 27,
-    "walkKm": 2290.4,
-    "rideKm": 2368
+    "walkKm": 2295.3,
+    "rideKm": 2370.6
    }
   }
  },
@@ -9362,20 +9388,20 @@
     "rideKm": 407
    },
    "division.bro.official.pc-2018-44": {
-    "rounds": 161,
+    "rounds": 163,
     "wins": 23,
-    "top10s": 87,
-    "kills": 283,
-    "damage": 40013.8,
+    "top10s": 88,
+    "kills": 299,
+    "damage": 41522.4,
     "headshots": 70,
-    "dbnos": 158,
-    "assists": 46,
-    "revives": 36,
-    "seconds": 144885,
+    "dbnos": 165,
+    "assists": 47,
+    "revives": 38,
+    "seconds": 146949,
     "longestKill": 456.6,
     "roundMostKills": 12,
-    "walkKm": 283.9,
-    "rideKm": 321.4
+    "walkKm": 288.8,
+    "rideKm": 324
    }
   }
  },
@@ -9387,13 +9413,7 @@
   "d75083fa-cceb-49d4-b861-85836a831576": "2026-11-17T08:07:29Z",
   "9227da71-6e15-4a66-9b7f-d570e9fff8ee": "2026-11-17T07:39:44Z",
   "ceffcf72-3b05-453c-995c-ccef7c52b8bb": "2026-11-17T06:45:42Z",
-  "8f96e0fd-f62c-40bf-a070-d27a968f26ba": "2026-11-16T09:37:21Z",
   "910ed122-abb5-4e5f-b016-6a0e7cbfc4d3": "2026-11-17T07:03:21Z",
-  "c0ef5e8d-8bef-4795-9b1e-97eef600e7a3": "2026-11-16T09:24:00Z",
-  "fc902afd-e4dc-4dcf-94e2-b0cdcc6eb88f": "2026-11-16T09:02:03Z",
-  "0d490124-9a85-45c1-8d23-bc957fb7bb5a": "2026-11-16T08:33:10Z",
-  "7fcc7d0a-f64c-4efb-ac98-33c38a445624": "2026-11-16T06:42:23Z",
-  "c72a43b0-46bc-4f03-a84d-76bdcbc71611": "2026-11-16T07:04:04Z",
   "705998b9-05ee-41e7-911d-28e8634eda83": "2026-11-17T07:24:29Z",
   "0695f7b9-39a5-4cd1-ab79-5c0edec65a17": "2026-11-17T19:48:26Z",
   "bf43ca28-3889-4db8-9481-988f950c81f2": "2026-11-17T20:28:17Z",
@@ -9507,6 +9527,8 @@
   "07536daf-bb05-4ee5-b657-cf884ae125d7": "2026-12-15T07:08:35Z",
   "6e205f67-6f25-4709-8114-41026e4c1a45": "2026-12-15T06:51:12Z",
   "33acd1a8-d86f-4c14-aa64-8418de6ef666": "2026-12-15T08:01:35Z",
-  "37b5fe9b-4360-4c1a-b274-7f28f8ab6141": "2026-12-15T07:34:26Z"
+  "37b5fe9b-4360-4c1a-b274-7f28f8ab6141": "2026-12-15T07:34:26Z",
+  "36756409-cf3b-4206-b9a0-678d9a41b41e": "2026-12-16T08:38:09Z",
+  "939c9326-5102-40bc-becc-5a802abac760": "2026-12-16T08:20:12Z"
  }
 }
