@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T21:45:17.263Z",
+ "updatedAt": "2026-12-17T01:01:45.715Z",
  "profilesAt": "2026-12-16T21:00:07.968Z",
  "seasons": {
   "at": "2026-12-15T21:44:50.544Z",
@@ -17,6 +17,19 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "cba53c7f-738a-48ef-abe0-f07dd424629b",
+     "at": "2026-12-16T21:28:36Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 719,
+     "k": 2,
+     "kn": 2,
+     "place": 4,
+     "lk": 74,
+     "t": 1683
+    },
     {
      "id": "ecdc67eb-769b-458e-9b9d-c48b1f239b27",
      "at": "2026-12-16T21:07:52Z",
@@ -4116,6 +4129,19 @@
    "name": "92EFFEKTEN",
    "games": [
     {
+     "id": "cba53c7f-738a-48ef-abe0-f07dd424629b",
+     "at": "2026-12-16T21:28:36Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 386,
+     "k": 1,
+     "kn": 2,
+     "place": 4,
+     "lk": 25,
+     "t": 1655
+    },
+    {
      "id": "ecdc67eb-769b-458e-9b9d-c48b1f239b27",
      "at": "2026-12-16T21:07:52Z",
      "mode": "squad-fpp",
@@ -6291,6 +6317,19 @@
   "account.2b7c5c7edded414fb1031fece86cda59": {
    "name": "92Diamond",
    "games": [
+    {
+     "id": "cba53c7f-738a-48ef-abe0-f07dd424629b",
+     "at": "2026-12-16T21:28:36Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 389,
+     "k": 2,
+     "kn": 3,
+     "place": 4,
+     "lk": 171,
+     "t": 1679
+    },
     {
      "id": "ecdc67eb-769b-458e-9b9d-c48b1f239b27",
      "at": "2026-12-16T21:07:52Z",
@@ -9605,6 +9644,7 @@
   "36756409-cf3b-4206-b9a0-678d9a41b41e": "2026-12-16T08:38:09Z",
   "939c9326-5102-40bc-becc-5a802abac760": "2026-12-16T08:20:12Z",
   "f2d3bf65-271a-46af-99c4-a1af9edcc77d": "2026-12-16T20:52:03Z",
-  "ecdc67eb-769b-458e-9b9d-c48b1f239b27": "2026-12-16T21:07:52Z"
+  "ecdc67eb-769b-458e-9b9d-c48b1f239b27": "2026-12-16T21:07:52Z",
+  "cba53c7f-738a-48ef-abe0-f07dd424629b": "2026-12-16T21:28:36Z"
  }
 }
