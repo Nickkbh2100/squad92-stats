@@ -49,25 +49,64 @@
 
   /* Hero */
   .hero {
-    position: relative; overflow: hidden; border-radius: 18px; padding: 28px 28px 24px;
+    position: relative; overflow: hidden; border-radius: 18px; padding: 24px 24px 22px 28px;
     background:
       linear-gradient(90deg, rgba(7,13,31,0.95) 0%, rgba(7,13,31,0.65) 55%, rgba(7,13,31,0.2) 100%),
       linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px) 0 0 / 40px 40px,
       linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px) 0 0 / 40px 40px,
       linear-gradient(135deg, #0b1a4a, #10235e 60%, #1a2f7a);
     border: 1px solid var(--ring);
-    display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-end; justify-content: space-between;
+    display: grid; grid-template-columns: 1fr minmax(280px, 360px); gap: 24px; align-items: end;
   }
   .hero svg.zone { position: absolute; right: -40px; top: -90px; width: 420px; height: 420px; pointer-events: none; opacity: 0.9; }
   .hero > * { position: relative; }
   .eyebrow { font-family: var(--cond); font-size: 18px; letter-spacing: 0.18em; color: var(--pubg); text-transform: uppercase; line-height: 1; }
-  h1 { margin: 6px 0 0; font-family: var(--stencil); font-weight: 400; font-size: clamp(44px, 9vw, 84px); line-height: 0.95; letter-spacing: 0.02em; }
+  h1 { margin: 6px 0 0; font-family: var(--stencil); font-weight: 400; font-size: clamp(42px, 8vw, 76px); line-height: 0.95; letter-spacing: 0.02em; }
   h1 .n { color: var(--pubg); }
   .tagline { font-family: var(--cond); font-size: 22px; color: var(--text-2); letter-spacing: 0.04em; margin-top: 4px; line-height: 1.1; }
   .sub { color: var(--muted); margin: 10px 0 0; font-size: 13px; }
 
-  .toolbar { display: flex; justify-content: flex-end; margin: 24px 0 -30px; }
-  .controls { display: flex; gap: 10px; align-items: center; }
+  /* Sidste aften (hero) */
+  .last { background: rgba(7,13,31,0.78); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 14px 16px 12px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  .last .lh { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .last .lt { font-family: var(--cond); font-size: 17px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pubg); line-height: 1; }
+  .last .ld { color: var(--text-2); font-size: 13px; }
+  .last .lstats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 10px; }
+  .last .lstats b { display: block; font-family: var(--cond); font-size: 30px; font-weight: 500; line-height: 1; }
+  .last .lstats b.win { color: var(--win); }
+  .last .lstats span { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .last .mvp { display: flex; align-items: center; gap: 8px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 9px; font-size: 13px; color: var(--text-2); }
+  .last .mvp b { color: var(--text); }
+  .last .mvp .tag { font: 800 10px/1 system-ui, sans-serif; letter-spacing: .06em; background: var(--pubg); color: #111; border-radius: 3px; padding: 3px 5px; }
+  .last a { margin-left: auto; color: var(--text); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .last a:hover { color: var(--pubg); }
+  .last a:focus-visible, .herolink:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; border-radius: 6px; }
+
+  /* Klæbende menu med filter */
+  .nav {
+    position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 12px; margin: 18px 0 0; padding: 10px 0;
+    background: rgba(7,13,31,0.88); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 0 0 100vmax rgba(7,13,31,0.88); clip-path: inset(0 -100vmax); border-bottom: 1px solid var(--ring);
+  }
+  .nav-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; mask-image: linear-gradient(90deg, #000 92%, transparent); }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { color: var(--text-2); text-decoration: none; font-family: var(--cond); font-size: 19px; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 10px 3px; border-radius: 8px; white-space: nowrap; line-height: 1.1; }
+  .nav-links a:hover { color: var(--text); background: var(--surface); }
+  .nav-links a[aria-current="true"] { color: var(--pubg); box-shadow: inset 0 -2px 0 var(--pubg); border-radius: 8px 8px 0 0; }
+  .nav-links a:focus-visible { outline: 2px solid var(--pubg); outline-offset: -2px; }
+  #app { counter-reset: sec; }
+  #app h2[id] { counter-increment: sec; scroll-margin-top: 76px; }
+  #app .divider[id] { scroll-margin-top: 76px; }
+  #app h2[id]::before { content: counter(sec, decimal-leading-zero); width: auto; height: auto; background: none; border-radius: 0; font-family: var(--stencil); font-size: 19px; color: var(--pubg); letter-spacing: 0.02em; padding-right: 10px; border-right: 2px solid var(--fck); transform: translateY(-1px); }
+
+  /* Kampe grupperet pr. aften */
+  .mday { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 12px 16px 8px; background: var(--surface-2); border-bottom: 1px solid var(--grid); }
+  .mday:not(:first-child) { border-top: 1px solid var(--grid); }
+  .mday b { font-family: var(--cond); font-size: 20px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1; }
+  .mday span { color: var(--text-2); font-size: 13px; }
+  .mday .w { color: var(--win); font-weight: 650; }
+
+  .controls { display: flex; gap: 10px; align-items: center; flex: none; }
   .controls label { font-family: var(--cond); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-2); font-size: 16px; line-height: 1; }
   .seg { display: inline-flex; background: var(--surface); border: 1px solid var(--ring); border-radius: 10px; padding: 3px; }
   .seg button { all: unset; cursor: pointer; padding: 6px 13px; border-radius: 7px; font-size: 14px; color: var(--text-2); font-weight: 600; }
@@ -81,7 +120,7 @@
   h2::before { content: ""; width: 10px; height: 22px; background: linear-gradient(var(--white) 50%, var(--fck) 50%); border-radius: 2px; transform: translateY(-2px); }
   h2 small { font-family: system-ui, sans-serif; font-size: 13px; letter-spacing: 0; text-transform: none; color: var(--muted); font-weight: 400; transform: translateY(-2px); }
 
-  .card { background: var(--surface); border: 1px solid var(--ring); border-radius: 14px; }
+  .card { background: var(--surface); border: 1px solid var(--ring); border-radius: 14px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.04); }
 
   /* Squad-KPI'er */
   .kpis { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
@@ -97,6 +136,8 @@
 
   /* Top 4 */
   .podium { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  #app > .podium:first-of-type { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
+  #app > .podium:first-of-type .p.first .big { font-size: 84px; }
   .p { padding: 18px 18px 16px; position: relative; overflow: hidden; }
   .p::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--c); }
   .p.first { background: linear-gradient(180deg, rgba(242,169,0,0.12), transparent 55%), var(--surface); border-color: rgba(242,169,0,0.5); }
@@ -111,7 +152,10 @@
   .p .big { font-family: var(--cond); font-size: 64px; font-weight: 500; line-height: 0.85; }
   .p .unit { color: var(--text-2); font-size: 13px; margin-top: 4px; }
   .meter { height: 6px; background: var(--grid); border-radius: 3px; margin: 14px 0 12px; overflow: hidden; }
-  .meter i { display: block; height: 100%; border-radius: 3px; }
+  .meter i { display: block; height: 100%; border-radius: 3px; transform-origin: left; animation: grow .7s cubic-bezier(.2,.8,.2,1); }
+  @keyframes grow { from { transform: scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .meter i { animation: none; } html { scroll-behavior: auto !important; } }
+  html { scroll-behavior: smooth; }
   .p dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin: 0; }
   .p dt { color: var(--muted); font-size: 12px; }
   .p dd { margin: 0; font-weight: 650; }
@@ -138,14 +182,16 @@
   .who { display: inline-flex; align-items: center; gap: 8px; font-weight: 650; }
 
   /* Kampliste */
-  .mlist > div { display: grid; grid-template-columns: 120px 150px 160px 1fr; gap: 6px 16px; padding: 12px 16px; border-bottom: 1px solid var(--grid); align-items: start; }
-  .mlist > div:last-child { border-bottom: 0; }
-  .mlist > div.won { background: linear-gradient(90deg, rgba(47,194,74,0.10), transparent 40%); }
+  .mlist > .mrow { display: grid; grid-template-columns: 52px 130px 150px 1fr auto; gap: 6px 16px; padding: 11px 16px; border-bottom: 1px solid var(--grid); align-items: center; }
+  .mlist > .mrow:last-child { border-bottom: 0; }
+  .mlist .when { font-family: var(--cond); font-size: 20px; line-height: 1; color: var(--text-2); }
+  .mlist > .mrow.won { background: linear-gradient(90deg, rgba(47,194,74,0.10), transparent 40%); }
   .mlist .mode { color: var(--text-2); font-size: 13px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip { display: inline-flex; align-items: center; gap: 6px; background: var(--surface-2); border-radius: 8px; padding: 3px 8px; font-size: 13px; white-space: nowrap; }
   .chip b { font-weight: 650; }
-  a.chip.replay { background: var(--pubg); color: #111; font-weight: 700; text-decoration: none; }
+  a.chip.replay { background: var(--pubg); color: #111; font-weight: 700; text-decoration: none; padding: 5px 10px; }
+  a.chip.replay:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
   a.chip.replay:hover { filter: brightness(1.1); }
   .herolink { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; background: var(--pubg); color: #111; font-weight: 700; text-decoration: none; padding: 8px 14px; border-radius: 10px; font-size: 14px; }
   .herolink:hover { filter: brightness(1.1); }
@@ -163,6 +209,8 @@
   .tip .v { font-family: var(--cond); font-size: 30px; line-height: 1; font-weight: 500; }
   .tip .r { color: var(--text-2); }
   .empty { padding: 28px; text-align: center; color: var(--text-2); }
+  .retry { all: unset; cursor: pointer; margin-top: 14px; background: var(--pubg); color: #111; font-weight: 700; padding: 10px 18px; border-radius: 10px; }
+  .retry:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
 
   footer { margin-top: 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--grid); padding-top: 20px; }
   footer strong { color: var(--text-2); }
@@ -232,20 +280,34 @@
   .wsbar i:hover, .wsbar i:focus-visible { filter: brightness(1.3); }
   .wsbar i:focus-visible { box-shadow: 0 0 0 2px var(--pubg); }
 
-  @media (max-width: 900px) { .podium { grid-template-columns: repeat(2, 1fr); } .kpis { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 900px) { .podium, #app > .podium:first-of-type { grid-template-columns: repeat(2, 1fr); } #app > .podium:first-of-type .p.first .big { font-size: 64px; } .kpis { grid-template-columns: repeat(3, 1fr); } .hero { grid-template-columns: 1fr; } }
   @media (max-width: 700px) {
     .multi { grid-template-columns: 1fr; }
     .profile { grid-template-columns: 1fr; }
     .wfavs { grid-template-columns: repeat(2, 1fr); }
     .records { grid-template-columns: repeat(2, 1fr); }
-    .mlist > div { grid-template-columns: 1fr auto; }
-    .mlist .when { grid-column: 1 / -1; font-size: 13px; }
-    .mlist .chips { grid-column: 1 / -1; }
+    .mlist > .mrow { grid-template-columns: 44px 1fr auto; gap: 6px 12px; }
+    .mlist .when { font-size: 18px; }
+    .mlist .place-c { grid-column: 3; grid-row: 1; justify-self: end; }
+    .mlist .chips { grid-column: 1 / 3; gap: 4px; }
+    .mlist .rp { grid-column: 3; grid-row: 2; align-self: end; }
+    .mlist .chip { font-size: 12px; padding: 2px 6px; gap: 4px; }
+    .mlist .chip .key { width: 8px; height: 8px; }
+    .nav { gap: 8px; }
+    .nav .controls label { display: none; }
     .hero { padding: 22px 18px 18px; }
     .hero svg.zone { width: 300px; height: 300px; right: -110px; top: -60px; opacity: 0.6; }
   }
   @media (max-width: 460px) {
-    .toolbar { justify-content: flex-start; margin-bottom: -20px; }
+    .nav { flex-direction: column; align-items: stretch; gap: 6px; padding: 8px 0; }
+    .nav .controls { justify-content: flex-start; }
+    .nav .seg { width: 100%; justify-content: space-between; }
+    .nav .seg button { flex: 1; text-align: center; padding: 10px 4px; }
+    .nav-links a { padding: 11px 10px 8px; }
+    a.chip.replay { padding: 9px 12px; }
+    #app h2[id], #app .divider[id] { scroll-margin-top: 108px; }
+    .last .lstats b { font-size: 26px; }
+    .last a { display: none; }
     .tiles { grid-template-columns: repeat(2, 1fr); }
     .wsrow { grid-template-columns: 78px 1fr 64px; font-size: 13px; }
     .wsrow .wv small { display: none; }
@@ -260,7 +322,7 @@
     .p { padding: 14px; } .p .big { font-size: 50px; } .p dl { grid-template-columns: repeat(2, 1fr); }
     .role { font-size: 13px; letter-spacing: 0.06em; }
   }
-  @media (max-width: 340px) { .podium { grid-template-columns: 1fr; } }
+  @media (max-width: 340px) { .podium, #app > .podium:first-of-type { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -284,9 +346,13 @@
       <p class="sub" id="sub">Indlæser …</p>
       <a class="herolink" href="replay.html">▶ Se 2D-replays af jeres kampe</a>
     </div>
+    <aside class="last" id="last" aria-label="Sidste aften" hidden></aside>
   </header>
 
-  <div class="toolbar">
+  <nav class="nav" aria-label="Sektioner og periode">
+    <div class="nav-links" id="navlinks">
+      <a href="#top4">Top 4</a><a href="#holdet">Holdet</a><a href="#skade">Skade</a><a href="#vaaben">Våben</a><a href="#revives">Revives</a><a href="#alle">Alle stats</a><a href="#kampe">Kampe</a><a href="#profiler">Profiler</a>
+    </div>
     <div class="controls">
       <label id="ctl-label">Seneste</label>
       <div class="seg" role="group" aria-labelledby="ctl-label" id="seg">
@@ -297,17 +363,16 @@
         <button data-n="0" aria-pressed="false">Alle</button>
       </div>
     </div>
-  </div>
-  <section id="kpis"></section>
-  <main id="app"></main>
+  </nav>
+  <main id="app"><div class="card empty" style="margin-top:24px">Indlæser jeres kampe …</div></main>
 
   <footer>
     <strong>Regler for hvilke kampe der tæller</strong>
     <ul>
       <li>Kun Duo og Squad (TPP og FPP), officielle kampe og ranked. Custom, events og træning tæller ikke.</li>
       <li>Hele holdet skal bestå af Squad92-medlemmer, og mindst 2 af jer skal være med. Er der en tilfældig spiller med via fill, tæller kampen ikke.</li>
-      <li>Hver spillers gennemsnit regnes ud fra hans egne seneste godkendte kampe.</li>
-      <li>Data hentes automatisk fra PUBG's officielle API ca. én gang i timen.</li>
+      <li>Hver spillers gennemsnit regnes ud fra spillerens egne seneste godkendte kampe.</li>
+      <li>Data hentes automatisk fra PUBG's officielle API hver time, og hvert 10. minut om aftenen.</li>
     </ul>
     <div class="sig">Squad<b>92</b> · Ingen er større end klubben</div>
     <p>Kort og data fra PUBG's officielle API og developer assets. Squad92 er en uofficiel fanside og er ikke tilknyttet PUBG/KRAFTON eller F.C. København.</p>
@@ -450,11 +515,76 @@ async function loadCheckedAt() {
   } catch { /* ingen adgang til GitHub API – vis bare datatidspunktet */ }
 }
 
+// En "aften" = kampe på samme dato, hvor kampe efter midnat (før kl. 06) tæller med til aftenen før
+const timeFmt = new Intl.DateTimeFormat('da-DK', { hour: '2-digit', minute: '2-digit' });
+const weekdayDay = new Intl.DateTimeFormat('da-DK', { weekday: 'long', day: 'numeric', month: 'short' });
+const eveningKey = (iso) => { const d = new Date(Date.parse(iso) - 6 * 3600e3); return `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`; };
+function evenings(matches) {
+  const out = [];
+  for (const m of matches) {
+    const k = eveningKey(m.createdAt);
+    let ev = out.at(-1);
+    if (!ev || ev.key !== k) { ev = { key: k, matches: [], teams: [] }; out.push(ev); }
+    ev.matches.push(m);
+    for (const t of m.teams) ev.teams.push({ m, t });
+  }
+  for (const ev of out) ev.best = Math.min(...ev.teams.map((x) => x.t.rank));
+  return out;
+}
+function renderLast() {
+  const box = document.getElementById('last');
+  const ev = evenings(state.data.matches)[0];
+  if (!ev) { box.hidden = true; return; }
+  const dmg = new Map(), kills = new Map();
+  for (const { t } of ev.teams) for (const p of t.players) {
+    dmg.set(p.name, (dmg.get(p.name) || 0) + p.damage);
+    kills.set(p.name, (kills.get(p.name) || 0) + p.kills);
+  }
+  const [mvp, mvpDmg] = [...dmg.entries()].sort((a, b) => b[1] - a[1])[0];
+  const wins = ev.teams.filter((x) => x.t.won).length;
+  const total = [...dmg.values()].reduce((a, b) => a + b, 0);
+  const color = (() => { const i = state.config.members.findIndex((n) => n.toLowerCase() === mvp.toLowerCase()); return i >= 0 ? `var(--s${i + 1})` : 'var(--muted)'; })();
+  box.replaceChildren(
+    el('div', { class: 'lh' }, el('span', { class: 'lt' }, 'Sidste aften'), el('span', { class: 'ld' }, weekdayDay.format(new Date(ev.matches[0].createdAt)))),
+    el('div', { class: 'lstats' },
+      el('div', {}, el('b', {}, ev.teams.length), el('span', {}, ev.teams.length === 1 ? 'kamp' : 'kampe')),
+      el('div', {}, el('b', { class: wins ? 'win' : '' }, wins ? `🍗 ${wins}` : `#${ev.best}`), el('span', {}, wins ? (wins === 1 ? 'sejr' : 'sejre') : 'bedste plac.')),
+      el('div', {}, el('b', {}, fmt(total)), el('span', {}, 'skade i alt'))),
+    el('div', { class: 'mvp' }, el('span', { class: 'tag' }, 'MVP'), el('span', { class: 'key', style: `background:${color}` }),
+      el('span', {}, el('b', {}, mvp), ` ${fmt(mvpDmg)} dmg · ${kills.get(mvp)} k`),
+      el('a', { href: '#kampe' }, 'Kampene ↓')));
+  box.hidden = false;
+}
+// Marker den sektion i menuen, man er nået til (beregnes ved scroll)
+let navTick = 0;
+function updateNav() {
+  const links = [...document.querySelectorAll('#navlinks a')];
+  const navH = document.querySelector('.nav')?.getBoundingClientRect().height || 60;
+  let active = null;
+  for (const a of links) {
+    const t = document.getElementById(a.getAttribute('href').slice(1));
+    if (t && t.getBoundingClientRect().top <= navH + 24) active = a;
+  }
+  // helt i bunden: sidste sektion
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = links.at(-1);
+  for (const a of links) {
+    if (a === active) {
+      if (a.getAttribute('aria-current') !== 'true') {
+        a.setAttribute('aria-current', 'true');
+        const box = a.parentElement; box.scrollTo({ left: a.offsetLeft - box.clientWidth / 2 + a.clientWidth / 2, behavior: 'smooth' });
+      }
+    } else a.removeAttribute('aria-current');
+  }
+}
+function observeSections() { updateNav(); }
+window.addEventListener('scroll', () => { cancelAnimationFrame(navTick); navTick = requestAnimationFrame(updateNav); }, { passive: true });
+
 function render() {
   const app = document.getElementById('app');
   app.replaceChildren();
   const { data } = state;
   renderStatus();
+  renderLast();
 
   if (!data.matches.length) {
     app.append(el('div', { class: 'card empty', style: 'margin-top:16px' },
@@ -489,9 +619,9 @@ function render() {
   };
   const kpiD = (label, value, sub, d) => el('div', { class: 'card kpi' }, el('div', { class: 'l' }, label), el('div', { class: 'v' }, value),
     el('div', { class: 's' }, sub), d ? el('div', {}, d) : null);
-  const kpis = document.getElementById('kpis');
+  const kpis = el('section', {});
   kpis.replaceChildren(
-    el('h2', {}, 'Holdet', el('small', {}, teams.length < allTeams.length ? `${nLabel.replace('kampe', 'fælles kampe')}` : 'alle fælles kampe')),
+    el('h2', { id: 'holdet' }, 'Holdet', el('small', {}, teams.length < allTeams.length ? `${nLabel.replace('kampe', 'fælles kampe')}` : 'alle fælles kampe')),
     el('div', { class: 'kpis' },
       kpiD('Fælles kampe', fmt(T.count), T.count ? `siden ${dayFmt.format(new Date(teams.at(-1).m.createdAt))}` : '–'),
       kpiD('Chicken dinners', fmt(T.wins), `${fmt(T.winRate, 1)} % win rate`, delta(T.winRate, A.winRate, 'high', ' pt')),
@@ -530,7 +660,7 @@ function render() {
   }
 
   // --- Top 4 ---
-  app.append(el('h2', {}, `Top ${Math.min(4, ranked.length)}`, el('small', {}, `gns. skade · ${nLabel}`)));
+  app.append(el('h2', { id: 'top4' }, `Top ${Math.min(4, ranked.length)}`, el('small', {}, `gns. skade · ${nLabel}`)));
   const podium = el('div', { class: 'podium' });
   ranked.slice(0, 4).forEach((p, i) => {
     const role = ROLES[i] || { label: '' };
@@ -551,9 +681,10 @@ function render() {
     ));
   });
   app.append(podium);
+  app.append(kpis);
 
   // --- Skade pr. kamp ---
-  app.append(el('h2', {}, 'Skade pr. kamp', el('small', {}, 'ældste → nyeste · 🍗 = chicken dinner')));
+  app.append(el('h2', { id: 'skade' }, 'Skade pr. kamp', el('small', {}, 'ældste → nyeste · 🍗 = chicken dinner')));
   const multi = el('div', { class: 'multi' });
   const yMax = niceMax(Math.max(100, ...players.flatMap((p) => p.games.map((g) => g.me.damage))));
   const charts = [];
@@ -574,7 +705,7 @@ function render() {
   renderRevives(app, teams, players);
 
   // --- Tabel ---
-  app.append(el('h2', {}, 'Alle stats', el('small', {}, nLabel)));
+  app.append(el('h2', { id: 'alle' }, 'Alle stats', el('small', {}, nLabel)));
   const head = ['Spiller', 'Kampe', 'Gns. skade', 'Bedste', 'Kills/kamp', 'K/D', 'Knocks/kamp', 'Assists/kamp', 'Revives', 'Headshots', 'Dinners', 'Top 10', 'Gns. plac.'];
   const tbody = el('tbody');
   for (const p of ranked) {
@@ -588,26 +719,32 @@ function render() {
   app.append(el('div', { class: 'card tablewrap' },
     el('table', {}, el('thead', {}, el('tr', {}, head.map((h) => el('th', { scope: 'col' }, h)))), tbody)));
 
-  // --- Seneste kampe ---
-  app.append(el('h2', {}, 'Seneste fælles kampe'));
+  // --- Seneste kampe, grupperet pr. aften ---
+  app.append(el('h2', { id: 'kampe' }, 'Seneste fælles kampe', el('small', {}, 'grupperet pr. aften')));
   const colorOf = new Map(players.map((p) => [p.name.toLowerCase(), p.color]));
   const list = el('div', { class: 'card mlist' });
-  for (const m of data.matches.slice(0, 15)) {
-    for (const t of m.teams) {
-      list.append(el('div', { class: t.won ? 'won' : '' },
-        el('div', { class: 'when dim' }, dateFmt.format(new Date(m.createdAt))),
+  for (const ev of evenings(data.matches.slice(0, 20))) {
+    const wins = ev.teams.filter((x) => x.t.won).length;
+    list.append(el('div', { class: 'mday' },
+      el('b', {}, weekdayDay.format(new Date(ev.matches[0].createdAt))),
+      el('span', {}, `${ev.teams.length} ${ev.teams.length === 1 ? 'kamp' : 'kampe'} · bedste #${ev.best}`),
+      wins ? el('span', { class: 'w' }, `🍗 ${wins} ${wins === 1 ? 'sejr' : 'sejre'}`) : null));
+    for (const { m, t } of ev.teams) {
+      list.append(el('div', { class: 'mrow' + (t.won ? ' won' : '') },
+        el('div', { class: 'when' }, timeFmt.format(new Date(m.createdAt))),
         el('div', {}, mapName(m.map), el('div', { class: 'mode' }, (MODES[m.gameMode] || m.gameMode) + (m.matchType === 'competitive' ? ' · Ranked' : ''))),
-        el('div', {}, el('span', { class: 'place' + (t.won ? ' win' : '') }, t.won ? '🍗 Chicken dinner' : `#${t.rank}`)),
+        el('div', { class: 'place-c' }, el('span', { class: 'place' + (t.won ? ' win' : '') }, t.won ? '🍗 Chicken dinner' : `#${t.rank}`)),
         el('div', { class: 'chips' }, [...t.players].sort((a, b) => b.damage - a.damage).map((pl) =>
           el('span', { class: 'chip' },
             el('span', { class: 'key', style: `background:${colorOf.get(pl.name.toLowerCase()) || 'var(--muted)'}` }),
-            el('b', {}, pl.name), el('span', {}, `${fmt(pl.damage)} dmg · ${pl.kills} k`))),
-          m.replay ? el('a', { class: 'chip replay', href: `replay.html?m=${encodeURIComponent(m.id)}` }, '▶ 2D-replay') : null)));
+            el('b', {}, pl.name), el('span', {}, `${fmt(pl.damage)} dmg · ${pl.kills} k`)))),
+        el('div', { class: 'rp' }, m.replay ? el('a', { class: 'chip replay', href: `replay.html?m=${encodeURIComponent(m.id)}`, 'aria-label': `2D-replay af kampen ${timeFmt.format(new Date(m.createdAt))} på ${mapName(m.map)}` }, '▶ Replay') : null)));
     }
   }
   app.append(list);
 
   renderPersonal(app, players);
+  observeSections();
 }
 
 // ================= Personlige stats =================
@@ -633,7 +770,7 @@ function renderPersonal(app, players) {
   if (!ps.length) return;
   const since = trackedSince();
 
-  app.append(el('div', { class: 'divider' }, el('b', {}, 'Personlige stats'),
+  app.append(el('div', { class: 'divider', id: 'profiler' }, el('b', {}, 'Personlige stats'),
     'Herunder tæller ALLE kampe, også solo og med andre spillere. Tallene kommer fra PUBG\'s egne profil-stats.'));
 
   // --- Rekorder ---
@@ -792,7 +929,7 @@ function renderRevives(app, teams, players) {
     for (const [n, c] of Object.entries(x.m.downs || {})) if (inTeam.has(n)) { const s = st.get(canon(n)); if (s) s.downs += c; }
   }
   const total = [...st.values()].reduce((a, s) => a + s.given, 0);
-  app.append(el('h2', {}, 'Revives', el('small', {}, `hvem rejser holdet · ${total} revives i ${teams.length} kampe`)));
+  app.append(el('h2', { id: 'revives' }, 'Revives', el('small', {}, `hvem rejser holdet · ${total} revives i ${teams.length} kampe`)));
   if (!total) { app.append(el('div', { class: 'card empty' }, 'Ingen revives i perioden.')); return; }
 
   const ranked = order.map((n) => ({ n, ...st.get(n) })).filter((r) => r.games).sort((a, b) => b.given - a.given || a.games - b.games);
@@ -837,7 +974,7 @@ function renderWeapons(app, teams, players) {
   const withData = teams.filter((x) => x.m.weapons);
   const colorBy = new Map(players.map((p) => [p.name.toLowerCase(), p.color]));
   const order = players.map((p) => p.name);
-  app.append(el('h2', {}, 'Våben', el('small', {}, withData.length
+  app.append(el('h2', { id: 'vaaben' }, 'Våben', el('small', {}, withData.length
     ? `skade pr. våben · ${withData.length} af ${teams.length} kampe har våbendata`
     : 'ingen våbendata i perioden')));
   if (!withData.length) {
@@ -990,8 +1127,13 @@ setInterval(async () => {
 }, 5 * 60 * 1000);
 
 load().catch((err) => {
+  console.error(err);
   document.getElementById('sub').textContent = 'Kunne ikke indlæse data.';
-  document.getElementById('app').append(el('div', { class: 'card empty' }, String(err)));
+  const retry = el('button', { class: 'retry' }, 'Prøv igen');
+  retry.addEventListener('click', () => location.reload());
+  document.getElementById('app').replaceChildren(el('div', { class: 'card empty', style: 'margin-top:24px' },
+    el('strong', {}, 'Statistikken kunne ikke hentes lige nu.'), el('br'),
+    'Det skyldes som regel en kort forbindelsesfejl eller at siden lige er ved at blive opdateret. ', el('br'), retry));
 });
 </script>
 </body>
