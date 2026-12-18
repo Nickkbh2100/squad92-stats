@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:24:47.662Z",
+ "updatedAt": "2026-12-18T22:32:37.190Z",
  "profilesAt": "2026-12-18T20:24:47.657Z",
  "seasons": {
   "at": "2026-12-18T13:46:05.434Z",
@@ -17,6 +17,71 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "042fe750-7c1e-4ff0-b960-48be07f72a38",
+     "at": "2026-12-18T21:53:56Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 251,
+     "k": 2,
+     "kn": 1,
+     "place": 19,
+     "lk": 11,
+     "t": 585
+    },
+    {
+     "id": "dace183f-f0cd-4d5f-a5ea-a09941327e2d",
+     "at": "2026-12-18T21:44:08Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 377,
+     "k": 1,
+     "kn": 3,
+     "place": 12,
+     "lk": 3,
+     "t": 489
+    },
+    {
+     "id": "17997b69-1244-4472-9b3a-5f0e12a84bbb",
+     "at": "2026-12-18T21:14:12Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 224,
+     "k": 0,
+     "kn": 1,
+     "place": 1,
+     "lk": 0,
+     "t": 1653
+    },
+    {
+     "id": "cc33e406-54e1-45b8-9405-97baeb9100ff",
+     "at": "2026-12-18T20:52:41Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 198,
+     "k": 0,
+     "kn": 0,
+     "place": 11,
+     "lk": 0,
+     "t": 1036
+    },
+    {
+     "id": "52b97ede-c4e7-42b1-afd8-20b14165f34e",
+     "at": "2026-12-18T20:32:41Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 438,
+     "k": 4,
+     "kn": 4,
+     "place": 2,
+     "lk": 16,
+     "t": 1029
+    },
     {
      "id": "cba53c7f-738a-48ef-abe0-f07dd424629b",
      "at": "2026-12-16T21:28:36Z",
@@ -2069,6 +2134,45 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "042fe750-7c1e-4ff0-b960-48be07f72a38",
+     "at": "2026-12-18T21:53:56Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 234,
+     "k": 0,
+     "kn": 1,
+     "place": 19,
+     "lk": 0,
+     "t": 587
+    },
+    {
+     "id": "dace183f-f0cd-4d5f-a5ea-a09941327e2d",
+     "at": "2026-12-18T21:44:08Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 52,
+     "k": 0,
+     "kn": 0,
+     "place": 12,
+     "lk": 0,
+     "t": 438
+    },
+    {
+     "id": "17997b69-1244-4472-9b3a-5f0e12a84bbb",
+     "at": "2026-12-18T21:14:12Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 409,
+     "k": 3,
+     "kn": 3,
+     "place": 1,
+     "lk": 271,
+     "t": 1653
+    },
     {
      "id": "7cf7cec2-492a-4426-904e-bf5a193f8339",
      "at": "2026-12-14T21:04:05Z",
@@ -4128,6 +4232,71 @@
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
    "name": "92EFFEKTEN",
    "games": [
+    {
+     "id": "042fe750-7c1e-4ff0-b960-48be07f72a38",
+     "at": "2026-12-18T21:53:56Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 19,
+     "lk": 0,
+     "t": 423
+    },
+    {
+     "id": "dace183f-f0cd-4d5f-a5ea-a09941327e2d",
+     "at": "2026-12-18T21:44:08Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 152,
+     "k": 1,
+     "kn": 3,
+     "place": 12,
+     "lk": 22,
+     "t": 413
+    },
+    {
+     "id": "17997b69-1244-4472-9b3a-5f0e12a84bbb",
+     "at": "2026-12-18T21:14:12Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 365,
+     "k": 5,
+     "kn": 4,
+     "place": 1,
+     "lk": 120,
+     "t": 1653
+    },
+    {
+     "id": "cc33e406-54e1-45b8-9405-97baeb9100ff",
+     "at": "2026-12-18T20:52:41Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 241,
+     "k": 2,
+     "kn": 2,
+     "place": 11,
+     "lk": 112,
+     "t": 1039
+    },
+    {
+     "id": "52b97ede-c4e7-42b1-afd8-20b14165f34e",
+     "at": "2026-12-18T20:32:41Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 520,
+     "k": 2,
+     "kn": 1,
+     "place": 2,
+     "lk": 106,
+     "t": 1036
+    },
     {
      "id": "cba53c7f-738a-48ef-abe0-f07dd424629b",
      "at": "2026-12-16T21:28:36Z",
@@ -6317,6 +6486,71 @@
   "account.2b7c5c7edded414fb1031fece86cda59": {
    "name": "92Diamond",
    "games": [
+    {
+     "id": "042fe750-7c1e-4ff0-b960-48be07f72a38",
+     "at": "2026-12-18T21:53:56Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 391,
+     "k": 2,
+     "kn": 4,
+     "place": 19,
+     "lk": 17,
+     "t": 593
+    },
+    {
+     "id": "dace183f-f0cd-4d5f-a5ea-a09941327e2d",
+     "at": "2026-12-18T21:44:08Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 209,
+     "k": 0,
+     "kn": 0,
+     "place": 12,
+     "lk": 0,
+     "t": 370
+    },
+    {
+     "id": "17997b69-1244-4472-9b3a-5f0e12a84bbb",
+     "at": "2026-12-18T21:14:12Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 496,
+     "k": 2,
+     "kn": 1,
+     "place": 1,
+     "lk": 112,
+     "t": 1653
+    },
+    {
+     "id": "cc33e406-54e1-45b8-9405-97baeb9100ff",
+     "at": "2026-12-18T20:52:41Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 470,
+     "k": 2,
+     "kn": 3,
+     "place": 11,
+     "lk": 29,
+     "t": 1039
+    },
+    {
+     "id": "52b97ede-c4e7-42b1-afd8-20b14165f34e",
+     "at": "2026-12-18T20:32:41Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Summerland_Main",
+     "dmg": 108,
+     "k": 1,
+     "kn": 1,
+     "place": 2,
+     "lk": 9,
+     "t": 1036
+    },
     {
      "id": "cab86e59-9fa0-4543-897c-bf01768eaffc",
      "at": "2026-12-17T09:14:39Z",
@@ -9743,6 +9977,11 @@
   "cab86e59-9fa0-4543-897c-bf01768eaffc": "2026-12-17T09:14:39Z",
   "a080ad5a-db5b-46d6-9bf9-61c8e6e43176": "2026-12-17T08:31:38Z",
   "c992a785-8b95-4a08-b6ce-8e6f40ecdfe9": "2026-12-17T08:54:23Z",
-  "396c544f-6f4e-4c50-ab54-a690571074b9": "2026-12-17T08:07:29Z"
+  "396c544f-6f4e-4c50-ab54-a690571074b9": "2026-12-17T08:07:29Z",
+  "042fe750-7c1e-4ff0-b960-48be07f72a38": "2026-12-18T21:53:56Z",
+  "17997b69-1244-4472-9b3a-5f0e12a84bbb": "2026-12-18T21:14:12Z",
+  "dace183f-f0cd-4d5f-a5ea-a09941327e2d": "2026-12-18T21:44:08Z",
+  "cc33e406-54e1-45b8-9405-97baeb9100ff": "2026-12-18T20:52:41Z",
+  "52b97ede-c4e7-42b1-afd8-20b14165f34e": "2026-12-18T20:32:41Z"
  }
 }
