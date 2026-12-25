@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T05:47:27.566Z",
- "profilesAt": "2026-12-25T05:47:27.560Z",
+ "updatedAt": "2026-12-25T13:33:56.797Z",
+ "profilesAt": "2026-12-25T13:33:56.790Z",
  "seasons": {
-  "at": "2026-12-24T11:22:09.847Z",
+  "at": "2026-12-25T13:32:54.934Z",
   "current": "division.bro.official.pc-2018-44",
   "year": [
    "division.bro.official.pc-2018-39",
@@ -2148,6 +2148,32 @@
    "name": "Vykso",
    "games": [
     {
+     "id": "043da922-d2a2-4dc6-a51d-f1ac7700c06c",
+     "at": "2026-12-25T12:43:39Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 19,
+     "lk": 0,
+     "t": 128
+    },
+    {
+     "id": "75d13c26-0ba1-4842-a02f-51e32fcee1a9",
+     "at": "2026-12-25T12:34:15Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 18,
+     "lk": 0,
+     "t": 293
+    },
+    {
      "id": "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5",
      "at": "2026-12-18T22:05:19Z",
      "mode": "squad-fpp",
@@ -3605,7 +3631,7 @@
     }
    ],
    "lifetime": {
-    "rounds": 6942,
+    "rounds": 6944,
     "wins": 360,
     "top10s": 2632,
     "kills": 7723,
@@ -3613,11 +3639,11 @@
     "headshots": 1694,
     "dbnos": 6465,
     "assists": 2354,
-    "revives": 2241,
-    "seconds": 5579091.2,
+    "revives": 2242,
+    "seconds": 5579512.2,
     "longestKill": 669.4,
     "roundMostKills": 11,
-    "walkKm": 8222.6,
+    "walkKm": 8223.3,
     "rideKm": 9525
    },
    "weapons": [
@@ -4239,7 +4265,7 @@
     }
    ],
    "year": {
-    "rounds": 884,
+    "rounds": 886,
     "wins": 59,
     "top10s": 424,
     "kills": 976,
@@ -4247,11 +4273,11 @@
     "headshots": 213,
     "dbnos": 915,
     "assists": 356,
-    "revives": 342,
-    "seconds": 776736,
+    "revives": 343,
+    "seconds": 777157,
     "longestKill": 493.3,
     "roundMostKills": 8,
-    "walkKm": 1764.8,
+    "walkKm": 1765.4,
     "rideKm": 1954.7
    }
   },
@@ -9697,7 +9723,7 @@
     "rideKm": 272
    },
    "division.bro.official.pc-2018-44": {
-    "rounds": 111,
+    "rounds": 113,
     "wins": 13,
     "top10s": 66,
     "kills": 130,
@@ -9705,11 +9731,11 @@
     "headshots": 31,
     "dbnos": 126,
     "assists": 50,
-    "revives": 41,
-    "seconds": 105230,
+    "revives": 42,
+    "seconds": 105651,
     "longestKill": 493.3,
     "roundMostKills": 7,
-    "walkKm": 233.3,
+    "walkKm": 233.9,
     "rideKm": 255.9
    }
   },
@@ -10008,6 +10034,8 @@
   "dace183f-f0cd-4d5f-a5ea-a09941327e2d": "2026-12-18T21:44:08Z",
   "cc33e406-54e1-45b8-9405-97baeb9100ff": "2026-12-18T20:52:41Z",
   "52b97ede-c4e7-42b1-afd8-20b14165f34e": "2026-12-18T20:32:41Z",
-  "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5": "2026-12-18T22:05:19Z"
+  "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5": "2026-12-18T22:05:19Z",
+  "75d13c26-0ba1-4842-a02f-51e32fcee1a9": "2026-12-25T12:34:15Z",
+  "043da922-d2a2-4dc6-a51d-f1ac7700c06c": "2026-12-25T12:43:39Z"
  }
 }
