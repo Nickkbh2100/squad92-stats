@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:33:56.793Z",
+ "updatedAt": "2026-12-25T23:01:47.076Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,296 @@
   }
  ],
  "matches": [
+  {
+   "id": "13044a23-1309-4476-9fc5-25a9f17ab1d9",
+   "createdAt": "2026-12-25T22:19:02Z",
+   "map": "Chimera_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1230,
+   "teams": [
+    {
+     "rank": 4,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 248.7,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 1,
+       "revives": 0,
+       "timeSurvived": 962,
+       "longestKill": 86.3,
+       "deathType": "byplayer",
+       "winPlace": 4
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 456.4,
+       "kills": 1,
+       "assists": 3,
+       "dbnos": 3,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 1003,
+       "longestKill": 178.2,
+       "deathType": "byplayer",
+       "winPlace": 4
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 468.8,
+       "kills": 4,
+       "assists": 0,
+       "dbnos": 3,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 985,
+       "longestKill": 154.6,
+       "deathType": "byplayer",
+       "winPlace": 4
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/25/22/41/440b1677-00b4-11f2-b7db-827426151ddb-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "M24": [
+      96,
+      0,
+      0
+     ],
+     "RPD": [
+      153,
+      1,
+      1
+     ]
+    },
+    "Nick-kbh": {
+     "Mini 14": [
+      219,
+      1,
+      1
+     ],
+     "Mortar Projectile": [
+      110,
+      1,
+      0
+     ],
+     "Mk12": [
+      27,
+      0,
+      0
+     ],
+     "UMP9": [
+      100,
+      1,
+      0
+     ]
+    },
+    "Vykso": {
+     "Mk47 Mutant": [
+      100,
+      1,
+      1
+     ],
+     "MP5K": [
+      249,
+      2,
+      3
+     ],
+     "VSS": [
+      120,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1,
+    "Vykso": 1
+   },
+   "replay": 1
+  },
+  {
+   "id": "1b315487-3f93-40d7-884a-26833432ad51",
+   "createdAt": "2026-12-25T21:49:10Z",
+   "map": "Baltic_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1662,
+   "teams": [
+    {
+     "rank": 3,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 50,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 1517,
+       "longestKill": 178.4,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "Nick-kbh",
+       "accountId": "account.f6559dc6972f41b4832f875cf21451b4",
+       "damage": 696.2,
+       "kills": 2,
+       "assists": 1,
+       "dbnos": 6,
+       "headshots": 1,
+       "revives": 1,
+       "timeSurvived": 1655,
+       "longestKill": 77.2,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 480.9,
+       "kills": 4,
+       "assists": 1,
+       "dbnos": 3,
+       "headshots": 1,
+       "revives": 1,
+       "timeSurvived": 1604,
+       "longestKill": 235.3,
+       "deathType": "suicide",
+       "winPlace": 3
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/25/22/18/0f096f5a-00b1-11f2-b85f-a64669a8de75-telemetry.json",
+   "weapons": {
+    "Vykso": {
+     "Mini 14": [
+      159,
+      1,
+      2
+     ],
+     "MP5K": [
+      124,
+      2,
+      2
+     ],
+     "VSS": [
+      198,
+      0,
+      0
+     ]
+    },
+    "92Diamond": {
+     "M24": [
+      50,
+      1,
+      1
+     ]
+    },
+    "Nick-kbh": {
+     "M24": [
+      490,
+      4,
+      1
+     ],
+     "M249": [
+      207,
+      2,
+      1
+     ]
+    }
+   },
+   "revives": [
+    [
+     "Nick-kbh",
+     "Vykso"
+    ],
+    [
+     "Vykso",
+     "92Diamond"
+    ]
+   ],
+   "downs": {
+    "Vykso": 2,
+    "92Diamond": 2
+   },
+   "replay": 1
+  },
+  {
+   "id": "5bab694e-e897-44bc-ba8a-b23decf4acaa",
+   "createdAt": "2026-12-25T21:44:26Z",
+   "map": "Chimera_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1266,
+   "teams": [
+    {
+     "rank": 29,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 545,
+       "longestKill": 0,
+       "deathType": "suicide",
+       "winPlace": 29
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 100,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 545,
+       "longestKill": 4.9,
+       "deathType": "byzone",
+       "winPlace": 29
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/25/22/07/8a50c4a3-00af-11f2-b85f-a64669a8de75-telemetry.json",
+   "weapons": {
+    "92Diamond": {},
+    "Vykso": {
+     "S686": [
+      100,
+      0,
+      1
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1
+   },
+   "replay": 1
+  },
   {
    "id": "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5",
    "createdAt": "2026-12-18T22:05:19Z",
@@ -13777,6 +14067,10 @@
   "52b97ede-c4e7-42b1-afd8-20b14165f34e": "2026-12-18T20:32:41Z",
   "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5": "2026-12-18T22:05:19Z",
   "75d13c26-0ba1-4842-a02f-51e32fcee1a9": "2026-12-25T12:34:15Z",
-  "043da922-d2a2-4dc6-a51d-f1ac7700c06c": "2026-12-25T12:43:39Z"
+  "043da922-d2a2-4dc6-a51d-f1ac7700c06c": "2026-12-25T12:43:39Z",
+  "13044a23-1309-4476-9fc5-25a9f17ab1d9": "2026-12-25T22:19:02Z",
+  "5bab694e-e897-44bc-ba8a-b23decf4acaa": "2026-12-25T21:44:26Z",
+  "1b315487-3f93-40d7-884a-26833432ad51": "2026-12-25T21:49:10Z",
+  "6a939719-629b-46b4-9a7a-501e3afa0385": "2026-12-25T21:14:43Z"
  }
 }

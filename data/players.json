@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T19:44:59.666Z",
+ "updatedAt": "2026-12-25T23:01:47.079Z",
  "profilesAt": "2026-12-25T19:44:59.660Z",
  "seasons": {
   "at": "2026-12-25T13:32:54.934Z",
@@ -17,6 +17,32 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "13044a23-1309-4476-9fc5-25a9f17ab1d9",
+     "at": "2026-12-25T22:19:02Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 456,
+     "k": 1,
+     "kn": 3,
+     "place": 4,
+     "lk": 178,
+     "t": 1003
+    },
+    {
+     "id": "1b315487-3f93-40d7-884a-26833432ad51",
+     "at": "2026-12-25T21:49:10Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 696,
+     "k": 2,
+     "kn": 6,
+     "place": 3,
+     "lk": 77,
+     "t": 1655
+    },
     {
      "id": "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5",
      "at": "2026-12-18T22:05:19Z",
@@ -2147,6 +2173,58 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "13044a23-1309-4476-9fc5-25a9f17ab1d9",
+     "at": "2026-12-25T22:19:02Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 469,
+     "k": 4,
+     "kn": 3,
+     "place": 4,
+     "lk": 155,
+     "t": 985
+    },
+    {
+     "id": "1b315487-3f93-40d7-884a-26833432ad51",
+     "at": "2026-12-25T21:49:10Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 481,
+     "k": 4,
+     "kn": 3,
+     "place": 3,
+     "lk": 235,
+     "t": 1604
+    },
+    {
+     "id": "5bab694e-e897-44bc-ba8a-b23decf4acaa",
+     "at": "2026-12-25T21:44:26Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 100,
+     "k": 1,
+     "kn": 0,
+     "place": 29,
+     "lk": 5,
+     "t": 545
+    },
+    {
+     "id": "6a939719-629b-46b4-9a7a-501e3afa0385",
+     "at": "2026-12-25T21:14:43Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 628,
+     "k": 7,
+     "kn": 8,
+     "place": 2,
+     "lk": 234,
+     "t": 1656
+    },
     {
      "id": "043da922-d2a2-4dc6-a51d-f1ac7700c06c",
      "at": "2026-12-25T12:43:39Z",
@@ -6552,6 +6630,45 @@
    "name": "92Diamond",
    "games": [
     {
+     "id": "13044a23-1309-4476-9fc5-25a9f17ab1d9",
+     "at": "2026-12-25T22:19:02Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 249,
+     "k": 1,
+     "kn": 1,
+     "place": 4,
+     "lk": 86,
+     "t": 962
+    },
+    {
+     "id": "1b315487-3f93-40d7-884a-26833432ad51",
+     "at": "2026-12-25T21:49:10Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 50,
+     "k": 1,
+     "kn": 1,
+     "place": 3,
+     "lk": 178,
+     "t": 1517
+    },
+    {
+     "id": "5bab694e-e897-44bc-ba8a-b23decf4acaa",
+     "at": "2026-12-25T21:44:26Z",
+     "mode": "duo-fpp",
+     "type": "official",
+     "map": "Chimera_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 29,
+     "lk": 0,
+     "t": 545
+    },
+    {
      "id": "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5",
      "at": "2026-12-18T22:05:19Z",
      "mode": "squad-fpp",
@@ -10036,6 +10153,10 @@
   "52b97ede-c4e7-42b1-afd8-20b14165f34e": "2026-12-18T20:32:41Z",
   "3dfa80d2-5085-4cb4-a6a4-f2e7d38a10c5": "2026-12-18T22:05:19Z",
   "75d13c26-0ba1-4842-a02f-51e32fcee1a9": "2026-12-25T12:34:15Z",
-  "043da922-d2a2-4dc6-a51d-f1ac7700c06c": "2026-12-25T12:43:39Z"
+  "043da922-d2a2-4dc6-a51d-f1ac7700c06c": "2026-12-25T12:43:39Z",
+  "13044a23-1309-4476-9fc5-25a9f17ab1d9": "2026-12-25T22:19:02Z",
+  "5bab694e-e897-44bc-ba8a-b23decf4acaa": "2026-12-25T21:44:26Z",
+  "1b315487-3f93-40d7-884a-26833432ad51": "2026-12-25T21:49:10Z",
+  "6a939719-629b-46b4-9a7a-501e3afa0385": "2026-12-25T21:14:43Z"
  }
 }
