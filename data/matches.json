@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:09:29.123Z",
+ "updatedAt": "2026-12-26T22:18:31.553Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,114 @@
   }
  ],
  "matches": [
+  {
+   "id": "383264f4-820c-4b3e-a6fc-4b4bb4567744",
+   "createdAt": "2026-12-26T21:47:14Z",
+   "map": "Chimera_Main",
+   "gameMode": "squad-fpp",
+   "matchType": "official",
+   "duration": 1267,
+   "teams": [
+    {
+     "rank": 6,
+     "won": false,
+     "players": [
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 176.7,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 604,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 6
+      },
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 863,
+       "kills": 1,
+       "assists": 1,
+       "dbnos": 4,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 1017,
+       "longestKill": 73.9,
+       "deathType": "byplayer",
+       "winPlace": 6
+      },
+      {
+       "name": "92EFFEKTEN",
+       "accountId": "account.a4b778ccd1024edc8934a50ed618d5a8",
+       "damage": 421.4,
+       "kills": 3,
+       "assists": 0,
+       "dbnos": 4,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 948,
+       "longestKill": 364.6,
+       "deathType": "byplayer",
+       "winPlace": 6
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/26/22/09/067c1388-0179-11f2-847c-1620d24fc958-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "Kar98k": [
+      177,
+      0,
+      0
+     ]
+    },
+    "Vykso": {
+     "M16A4": [
+      100,
+      1,
+      0
+     ],
+     "M24": [
+      333,
+      0,
+      0
+     ],
+     "MP5K": [
+      397,
+      3,
+      1
+     ],
+     "Frag Grenade": [
+      33,
+      0,
+      0
+     ]
+    },
+    "92EFFEKTEN": {
+     "M24": [
+      290,
+      3,
+      1
+     ],
+     "MP5K": [
+      132,
+      1,
+      2
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1,
+    "92EFFEKTEN": 1
+   },
+   "replay": 1
+  },
   {
    "id": "5e44216f-233e-4bb8-9034-c803593b4d1c",
    "createdAt": "2026-12-26T21:35:56Z",
@@ -14530,6 +14638,7 @@
   "22112c2d-1b6a-4247-83b2-a297f40783e2": "2026-12-26T20:50:30Z",
   "f54cf6b9-ad4a-4c0a-8a22-51440089112a": "2026-12-26T19:38:25Z",
   "64e04944-9468-4dae-a332-9d4217541549": "2026-12-26T21:26:39Z",
-  "5e44216f-233e-4bb8-9034-c803593b4d1c": "2026-12-26T21:35:56Z"
+  "5e44216f-233e-4bb8-9034-c803593b4d1c": "2026-12-26T21:35:56Z",
+  "383264f4-820c-4b3e-a6fc-4b4bb4567744": "2026-12-26T21:47:14Z"
  }
 }
