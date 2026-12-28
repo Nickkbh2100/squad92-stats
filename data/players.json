@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T23:13:55.740Z",
- "profilesAt": "2026-12-27T22:08:44.383Z",
+ "updatedAt": "2026-12-28T07:59:13.501Z",
+ "profilesAt": "2026-12-28T07:59:13.494Z",
  "seasons": {
   "at": "2026-12-27T22:07:46.017Z",
   "current": "division.bro.official.pc-2018-44",
@@ -1696,27 +1696,27 @@
     }
    ],
    "lifetime": {
-    "rounds": 5165,
+    "rounds": 5168,
     "wins": 246,
-    "top10s": 1879,
-    "kills": 4605,
-    "damage": 822349.8,
-    "headshots": 1105,
-    "dbnos": 4062,
-    "assists": 1571,
-    "revives": 1424,
-    "seconds": 4023965.7,
+    "top10s": 1881,
+    "kills": 4608,
+    "damage": 823253.6,
+    "headshots": 1107,
+    "dbnos": 4065,
+    "assists": 1574,
+    "revives": 1426,
+    "seconds": 4026602.7,
     "longestKill": 671.3,
     "roundMostKills": 13,
-    "walkKm": 5694.5,
-    "rideKm": 7070.3
+    "walkKm": 5699.8,
+    "rideKm": 7084.1
    },
    "weapons": [
     {
      "id": "Item_Weapon_MP5K_C",
      "name": "MP5K",
      "kills": 348,
-     "damage": 50706,
+     "damage": 50794,
      "headshots": 307,
      "knocks": 286,
      "longestKill": 130,
@@ -1760,8 +1760,8 @@
      "id": "Item_Weapon_Mk12_C",
      "name": "Mk12",
      "kills": 177,
-     "damage": 53585,
-     "headshots": 293,
+     "damage": 53636,
+     "headshots": 294,
      "knocks": 206,
      "longestKill": 560,
      "mostKillsInAGame": 3,
@@ -1803,10 +1803,10 @@
     {
      "id": "Item_Weapon_AK47_C",
      "name": "AKM",
-     "kills": 119,
-     "damage": 18152,
+     "kills": 120,
+     "damage": 18438,
      "headshots": 66,
-     "knocks": 100,
+     "knocks": 102,
      "longestKill": 232,
      "mostKillsInAGame": 5,
      "level": 82
@@ -2297,20 +2297,20 @@
     }
    ],
    "year": {
-    "rounds": 895,
+    "rounds": 898,
     "wins": 58,
-    "top10s": 401,
-    "kills": 1006,
-    "damage": 180843.4,
-    "headshots": 269,
-    "dbnos": 934,
-    "assists": 328,
-    "revives": 320,
-    "seconds": 763966,
+    "top10s": 403,
+    "kills": 1009,
+    "damage": 181747.2,
+    "headshots": 271,
+    "dbnos": 937,
+    "assists": 331,
+    "revives": 322,
+    "seconds": 766603,
     "longestKill": 671.3,
     "roundMostKills": 9,
-    "walkKm": 1459.4,
-    "rideKm": 1851.4
+    "walkKm": 1464.6,
+    "rideKm": 1865.2
    }
   },
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
@@ -4112,29 +4112,29 @@
     }
    ],
    "lifetime": {
-    "rounds": 6963,
+    "rounds": 6967,
     "wins": 361,
-    "top10s": 2642,
-    "kills": 7751,
-    "damage": 1315828.3,
-    "headshots": 1697,
-    "dbnos": 6498,
-    "assists": 2361,
-    "revives": 2249,
-    "seconds": 5596319.2,
+    "top10s": 2645,
+    "kills": 7758,
+    "damage": 1316901.7,
+    "headshots": 1699,
+    "dbnos": 6502,
+    "assists": 2362,
+    "revives": 2250,
+    "seconds": 5599907.2,
     "longestKill": 669.4,
     "roundMostKills": 11,
-    "walkKm": 8262.8,
-    "rideKm": 9556.1
+    "walkKm": 8271.1,
+    "rideKm": 9569.6
    },
    "weapons": [
     {
      "id": "Item_Weapon_MP5K_C",
      "name": "MP5K",
      "kills": 984,
-     "damage": 152380,
+     "damage": 152526,
      "headshots": 803,
-     "knocks": 883,
+     "knocks": 884,
      "longestKill": 119,
      "mostKillsInAGame": 6,
      "level": 58
@@ -4142,8 +4142,8 @@
     {
      "id": "Item_Weapon_UMP_C",
      "name": "UMP45",
-     "kills": 297,
-     "damage": 43207,
+     "kills": 298,
+     "damage": 43307,
      "headshots": 157,
      "knocks": 277,
      "longestKill": 97,
@@ -4274,10 +4274,10 @@
     {
      "id": "Item_Weapon_AUG_C",
      "name": "AUG",
-     "kills": 108,
-     "damage": 16199,
-     "headshots": 83,
-     "knocks": 81,
+     "kills": 111,
+     "damage": 16361,
+     "headshots": 84,
+     "knocks": 83,
      "longestKill": 120,
      "mostKillsInAGame": 4,
      "level": 62
@@ -4296,13 +4296,13 @@
     {
      "id": "Item_Weapon_VSS_C",
      "name": "VSS",
-     "kills": 85,
-     "damage": 20529,
-     "headshots": 100,
+     "kills": 86,
+     "damage": 20731,
+     "headshots": 102,
      "knocks": 80,
      "longestKill": 427,
      "mostKillsInAGame": 4,
-     "level": 77
+     "level": 78
     },
     {
      "id": "Item_Weapon_Dragunov_C",
@@ -4746,20 +4746,20 @@
     }
    ],
    "year": {
-    "rounds": 905,
+    "rounds": 909,
     "wins": 60,
-    "top10s": 434,
-    "kills": 1004,
-    "damage": 185280.1,
-    "headshots": 216,
-    "dbnos": 948,
-    "assists": 363,
-    "revives": 350,
-    "seconds": 793964,
+    "top10s": 437,
+    "kills": 1011,
+    "damage": 186353.5,
+    "headshots": 218,
+    "dbnos": 952,
+    "assists": 364,
+    "revives": 351,
+    "seconds": 797552,
     "longestKill": 493.3,
     "roundMostKills": 8,
-    "walkKm": 1805,
-    "rideKm": 1985.8
+    "walkKm": 1813.3,
+    "rideKm": 1999.3
    }
   },
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
@@ -10327,20 +10327,20 @@
     "rideKm": 238.9
    },
    "division.bro.official.pc-2018-44": {
-    "rounds": 120,
+    "rounds": 123,
     "wins": 12,
-    "top10s": 73,
-    "kills": 152,
-    "damage": 28223.6,
-    "headshots": 44,
-    "dbnos": 134,
-    "assists": 54,
-    "revives": 46,
-    "seconds": 114872,
+    "top10s": 75,
+    "kills": 155,
+    "damage": 29127.4,
+    "headshots": 46,
+    "dbnos": 137,
+    "assists": 57,
+    "revives": 48,
+    "seconds": 117509,
     "longestKill": 518.4,
     "roundMostKills": 9,
-    "walkKm": 220.8,
-    "rideKm": 255.7
+    "walkKm": 226,
+    "rideKm": 269.5
    }
   },
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
@@ -10425,20 +10425,20 @@
     "rideKm": 272
    },
    "division.bro.official.pc-2018-44": {
-    "rounds": 132,
+    "rounds": 136,
     "wins": 14,
-    "top10s": 76,
-    "kills": 158,
-    "damage": 30494.2,
-    "headshots": 34,
-    "dbnos": 159,
-    "assists": 57,
-    "revives": 49,
-    "seconds": 122458,
+    "top10s": 79,
+    "kills": 165,
+    "damage": 31567.6,
+    "headshots": 36,
+    "dbnos": 163,
+    "assists": 58,
+    "revives": 50,
+    "seconds": 126046,
     "longestKill": 493.3,
     "roundMostKills": 7,
-    "walkKm": 273.5,
-    "rideKm": 287
+    "walkKm": 281.8,
+    "rideKm": 300.5
    }
   },
   "account.a4b778ccd1024edc8934a50ed618d5a8": {
