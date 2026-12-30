@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T00:26:00.868Z",
- "profilesAt": "2026-12-29T18:45:46.868Z",
+ "updatedAt": "2026-12-30T00:58:23.468Z",
+ "profilesAt": "2026-12-30T00:58:23.458Z",
  "seasons": {
   "at": "2026-12-29T02:19:58.277Z",
   "current": "division.bro.official.pc-2018-44",
@@ -4294,29 +4294,29 @@
     }
    ],
    "lifetime": {
-    "rounds": 6974,
+    "rounds": 6977,
     "wins": 362,
-    "top10s": 2648,
-    "kills": 7774,
-    "damage": 1320151.5,
+    "top10s": 2649,
+    "kills": 7778,
+    "damage": 1320757.4,
     "headshots": 1704,
-    "dbnos": 6523,
-    "assists": 2364,
+    "dbnos": 6528,
+    "assists": 2365,
     "revives": 2254,
-    "seconds": 5607176.2,
+    "seconds": 5609066.2,
     "longestKill": 669.4,
     "roundMostKills": 11,
-    "walkKm": 8286.9,
+    "walkKm": 8291.8,
     "rideKm": 9583.1
    },
    "weapons": [
     {
      "id": "Item_Weapon_MP5K_C",
      "name": "MP5K",
-     "kills": 986,
-     "damage": 152699,
+     "kills": 987,
+     "damage": 152782,
      "headshots": 804,
-     "knocks": 885,
+     "knocks": 886,
      "longestKill": 119,
      "mostKillsInAGame": 6,
      "level": 59
@@ -4336,7 +4336,7 @@
      "id": "Item_Weapon_Mini14_C",
      "name": "Mini 14",
      "kills": 251,
-     "damage": 74045,
+     "damage": 74071,
      "headshots": 366,
      "knocks": 257,
      "longestKill": 473,
@@ -4379,10 +4379,10 @@
     {
      "id": "Item_Weapon_JS9_C",
      "name": "JS9",
-     "kills": 191,
-     "damage": 30874,
+     "kills": 192,
+     "damage": 31078,
      "headshots": 183,
-     "knocks": 179,
+     "knocks": 181,
      "longestKill": 90,
      "mostKillsInAGame": 8,
      "level": 94
@@ -4391,7 +4391,7 @@
      "id": "Item_Weapon_Kar98k_C",
      "name": "Kar98k",
      "kills": 179,
-     "damage": 46378,
+     "damage": 46490,
      "headshots": 185,
      "knocks": 218,
      "longestKill": 669,
@@ -4608,6 +4608,17 @@
      "level": 84
     },
     {
+     "id": "Item_Weapon_AK47_C",
+     "name": "AKM",
+     "kills": 37,
+     "damage": 8321,
+     "headshots": 33,
+     "knocks": 38,
+     "longestKill": 406,
+     "mostKillsInAGame": 2,
+     "level": 64
+    },
+    {
      "id": "Item_Weapon_M249_C",
      "name": "M249",
      "kills": 37,
@@ -4617,17 +4628,6 @@
      "longestKill": 73,
      "mostKillsInAGame": 5,
      "level": 37
-    },
-    {
-     "id": "Item_Weapon_AK47_C",
-     "name": "AKM",
-     "kills": 35,
-     "damage": 8140,
-     "headshots": 33,
-     "knocks": 36,
-     "longestKill": 406,
-     "mostKillsInAGame": 2,
-     "level": 63
     },
     {
      "id": "Item_Weapon_Mosin_C",
@@ -4928,19 +4928,19 @@
     }
    ],
    "year": {
-    "rounds": 916,
+    "rounds": 919,
     "wins": 61,
-    "top10s": 440,
-    "kills": 1027,
-    "damage": 189603.3,
+    "top10s": 441,
+    "kills": 1031,
+    "damage": 190209.2,
     "headshots": 223,
-    "dbnos": 973,
-    "assists": 366,
+    "dbnos": 978,
+    "assists": 367,
     "revives": 355,
-    "seconds": 804821,
+    "seconds": 806711,
     "longestKill": 493.3,
     "roundMostKills": 8,
-    "walkKm": 1829,
+    "walkKm": 1833.9,
     "rideKm": 2012.8
    }
   },
@@ -10698,19 +10698,19 @@
     "rideKm": 272
    },
    "division.bro.official.pc-2018-44": {
-    "rounds": 143,
+    "rounds": 146,
     "wins": 15,
-    "top10s": 82,
-    "kills": 181,
-    "damage": 34817.4,
+    "top10s": 83,
+    "kills": 185,
+    "damage": 35423.3,
     "headshots": 41,
-    "dbnos": 184,
-    "assists": 60,
+    "dbnos": 189,
+    "assists": 61,
     "revives": 54,
-    "seconds": 133315,
+    "seconds": 135205,
     "longestKill": 493.3,
     "roundMostKills": 7,
-    "walkKm": 297.5,
+    "walkKm": 302.4,
     "rideKm": 314
    }
   },
