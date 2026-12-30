@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T22:18:28.902Z",
+ "updatedAt": "2026-12-30T22:36:32.583Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,71 @@
   }
  ],
  "matches": [
+  {
+   "id": "f1109684-046b-4d72-8d3a-e97a50ff4ef0",
+   "createdAt": "2026-12-30T22:05:49Z",
+   "map": "Baltic_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1598,
+   "teams": [
+    {
+     "rank": 27,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 210,
+       "kills": 1,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 560,
+       "longestKill": 22.9,
+       "deathType": "byplayer",
+       "winPlace": 27
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 0,
+       "kills": 0,
+       "assists": 0,
+       "dbnos": 0,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 109,
+       "longestKill": 0,
+       "deathType": "byplayer",
+       "winPlace": 27
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/30/22/32/de878708-04a0-11f2-a79e-42b9f98b0440-telemetry.json",
+   "weapons": {
+    "92Diamond": {},
+    "Vykso": {
+     "RPD": [
+      134,
+      1,
+      0
+     ],
+     "Vector": [
+      76,
+      0,
+      1
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1
+   },
+   "replay": 1
+  },
   {
    "id": "c67437e0-a5cb-4125-90e6-20aa705147c8",
    "createdAt": "2026-12-30T21:40:07Z",
@@ -16416,6 +16481,7 @@
   "920d8e1b-923c-4ead-9115-b78182a1ec7e": "2026-12-30T20:42:40Z",
   "86f0e888-2bac-4910-9246-b87ff22e996f": "2026-12-30T20:37:28Z",
   "d5404d84-87ae-43fc-bdc3-044f96e57883": "2026-12-30T20:03:36Z",
-  "c67437e0-a5cb-4125-90e6-20aa705147c8": "2026-12-30T21:40:07Z"
+  "c67437e0-a5cb-4125-90e6-20aa705147c8": "2026-12-30T21:40:07Z",
+  "f1109684-046b-4d72-8d3a-e97a50ff4ef0": "2026-12-30T22:05:49Z"
  }
 }
