@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:59:48.710Z",
+ "updatedAt": "2026-12-30T21:59:22.521Z",
  "profilesAt": "2026-12-30T15:59:48.699Z",
  "seasons": {
   "at": "2026-12-30T07:49:55.947Z",
@@ -17,6 +17,71 @@
   "account.f6559dc6972f41b4832f875cf21451b4": {
    "name": "Nick-kbh",
    "games": [
+    {
+     "id": "e6672457-04ea-48ce-812d-3e032b3a81b5",
+     "at": "2026-12-30T21:13:07Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 227,
+     "k": 1,
+     "kn": 0,
+     "place": 4,
+     "lk": 21,
+     "t": 1368
+    },
+    {
+     "id": "d5321c91-f290-43b7-9a97-3f08deeb19a6",
+     "at": "2026-12-30T20:48:33Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 437,
+     "k": 1,
+     "kn": 2,
+     "place": 7,
+     "lk": 258,
+     "t": 1234
+    },
+    {
+     "id": "920d8e1b-923c-4ead-9115-b78182a1ec7e",
+     "at": "2026-12-30T20:42:40Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 58,
+     "k": 0,
+     "kn": 0,
+     "place": 28,
+     "lk": 0,
+     "t": 148
+    },
+    {
+     "id": "86f0e888-2bac-4910-9246-b87ff22e996f",
+     "at": "2026-12-30T20:37:28Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 25,
+     "lk": 0,
+     "t": 84
+    },
+    {
+     "id": "d5404d84-87ae-43fc-bdc3-044f96e57883",
+     "at": "2026-12-30T20:03:36Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 244,
+     "k": 1,
+     "kn": 1,
+     "place": 8,
+     "lk": 25,
+     "t": 1311
+    },
     {
      "id": "d7d51ba3-e4d6-4301-b3a8-e4ff7fa068bc",
      "at": "2026-12-28T21:39:55Z",
@@ -2355,6 +2420,58 @@
   "account.5a44325cf7ce46f78d3fb7ce9d2cd74b": {
    "name": "Vykso",
    "games": [
+    {
+     "id": "e6672457-04ea-48ce-812d-3e032b3a81b5",
+     "at": "2026-12-30T21:13:07Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 343,
+     "k": 2,
+     "kn": 1,
+     "place": 4,
+     "lk": 20,
+     "t": 1481
+    },
+    {
+     "id": "d5321c91-f290-43b7-9a97-3f08deeb19a6",
+     "at": "2026-12-30T20:48:33Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 309,
+     "k": 1,
+     "kn": 1,
+     "place": 7,
+     "lk": 139,
+     "t": 1054
+    },
+    {
+     "id": "920d8e1b-923c-4ead-9115-b78182a1ec7e",
+     "at": "2026-12-30T20:42:40Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 113,
+     "k": 0,
+     "kn": 1,
+     "place": 28,
+     "lk": 0,
+     "t": 131
+    },
+    {
+     "id": "86f0e888-2bac-4910-9246-b87ff22e996f",
+     "at": "2026-12-30T20:37:28Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 95,
+     "k": 0,
+     "kn": 0,
+     "place": 25,
+     "lk": 0,
+     "t": 182
+    },
     {
      "id": "ce2d9abc-7100-4da6-8329-fb94787d63e4",
      "at": "2026-12-29T21:22:39Z",
@@ -7371,6 +7488,58 @@
    "name": "92Diamond",
    "games": [
     {
+     "id": "e6672457-04ea-48ce-812d-3e032b3a81b5",
+     "at": "2026-12-30T21:13:07Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 439,
+     "k": 2,
+     "kn": 5,
+     "place": 4,
+     "lk": 65,
+     "t": 1379
+    },
+    {
+     "id": "d5321c91-f290-43b7-9a97-3f08deeb19a6",
+     "at": "2026-12-30T20:48:33Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Baltic_Main",
+     "dmg": 84,
+     "k": 0,
+     "kn": 0,
+     "place": 7,
+     "lk": 0,
+     "t": 1059
+    },
+    {
+     "id": "920d8e1b-923c-4ead-9115-b78182a1ec7e",
+     "at": "2026-12-30T20:42:40Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 123,
+     "k": 1,
+     "kn": 1,
+     "place": 28,
+     "lk": 1,
+     "t": 148
+    },
+    {
+     "id": "86f0e888-2bac-4910-9246-b87ff22e996f",
+     "at": "2026-12-30T20:37:28Z",
+     "mode": "squad-fpp",
+     "type": "official",
+     "map": "Tiger_Main",
+     "dmg": 0,
+     "k": 0,
+     "kn": 0,
+     "place": 25,
+     "lk": 0,
+     "t": 88
+    },
+    {
      "id": "d7d51ba3-e4d6-4301-b3a8-e4ff7fa068bc",
      "at": "2026-12-28T21:39:55Z",
      "mode": "squad-fpp",
@@ -10912,10 +11081,6 @@
   }
  },
  "logged": {
-  "763730cd-f8df-4e4a-8812-e5a6478a96e5": "2026-11-30T20:32:55Z",
-  "de28be92-60e9-4776-863c-ac5a7abf7dca": "2026-11-30T21:02:31Z",
-  "10b61711-7114-437e-bdf4-23a78a8f13cf": "2026-11-30T21:13:21Z",
-  "64490a7d-9f72-4b8b-918b-e3cc8c89d5a7": "2026-11-30T21:36:32Z",
   "2f49dc53-004d-4c50-9346-6d5e55b897c8": "2026-12-01T12:56:14Z",
   "ebabc9f6-da2a-4127-9380-24dc1decd56c": "2026-12-01T12:40:00Z",
   "39ed916d-3b44-4f38-9552-37d20e699f6f": "2026-12-02T09:14:31Z",
@@ -11037,6 +11202,11 @@
   "1a70cf65-51ba-499e-9574-278840000a39": "2026-12-28T19:02:11Z",
   "ce2d9abc-7100-4da6-8329-fb94787d63e4": "2026-12-29T21:22:39Z",
   "bf2f35a7-edff-4ea5-9dd5-c9e89066bd9e": "2026-12-29T20:48:07Z",
-  "f9226386-6b27-48e2-9275-6c5eac1f2a78": "2026-12-29T20:55:20Z"
+  "f9226386-6b27-48e2-9275-6c5eac1f2a78": "2026-12-29T20:55:20Z",
+  "e6672457-04ea-48ce-812d-3e032b3a81b5": "2026-12-30T21:13:07Z",
+  "d5321c91-f290-43b7-9a97-3f08deeb19a6": "2026-12-30T20:48:33Z",
+  "920d8e1b-923c-4ead-9115-b78182a1ec7e": "2026-12-30T20:42:40Z",
+  "86f0e888-2bac-4910-9246-b87ff22e996f": "2026-12-30T20:37:28Z",
+  "d5404d84-87ae-43fc-bdc3-044f96e57883": "2026-12-30T20:03:36Z"
  }
 }
