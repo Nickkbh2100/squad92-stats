@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T22:36:32.583Z",
+ "updatedAt": "2026-12-31T00:39:03.377Z",
  "members": [
   {
    "name": "Nick-kbh",
@@ -19,6 +19,92 @@
   }
  ],
  "matches": [
+  {
+   "id": "e72f826a-8342-47a2-9f4d-fe515a9327b2",
+   "createdAt": "2026-12-30T22:18:30Z",
+   "map": "Baltic_Main",
+   "gameMode": "duo-fpp",
+   "matchType": "official",
+   "duration": 1972,
+   "teams": [
+    {
+     "rank": 3,
+     "won": false,
+     "players": [
+      {
+       "name": "Vykso",
+       "accountId": "account.5a44325cf7ce46f78d3fb7ce9d2cd74b",
+       "damage": 1172.9,
+       "kills": 8,
+       "assists": 2,
+       "dbnos": 4,
+       "headshots": 3,
+       "revives": 0,
+       "timeSurvived": 1677,
+       "longestKill": 231.9,
+       "deathType": "byplayer",
+       "winPlace": 3
+      },
+      {
+       "name": "92Diamond",
+       "accountId": "account.2b7c5c7edded414fb1031fece86cda59",
+       "damage": 73.2,
+       "kills": 2,
+       "assists": 0,
+       "dbnos": 1,
+       "headshots": 0,
+       "revives": 0,
+       "timeSurvived": 1427,
+       "longestKill": 37.1,
+       "deathType": "byzone",
+       "winPlace": 3
+      }
+     ]
+    }
+   ],
+   "telemetry": "https://telemetry-cdn.pubg.com/bluehole-pubg/steam/2026/12/30/22/47/0f9ae50e-04a3-11f2-9f30-96ace51d2233-telemetry.json",
+   "weapons": {
+    "92Diamond": {
+     "Køretøj": [
+      27,
+      1,
+      1
+     ],
+     "M416": [
+      46,
+      0,
+      1
+     ]
+    },
+    "Vykso": {
+     "MP5K": [
+      497,
+      1,
+      3
+     ],
+     "M24": [
+      579,
+      3,
+      5
+     ],
+     "Bluezone Grenade": [
+      20,
+      0,
+      0
+     ],
+     "C4": [
+      76,
+      0,
+      0
+     ]
+    }
+   },
+   "revives": [],
+   "downs": {
+    "92Diamond": 1
+   },
+   "replay": 1
+  },
   {
    "id": "f1109684-046b-4d72-8d3a-e97a50ff4ef0",
    "createdAt": "2026-12-30T22:05:49Z",
@@ -16482,6 +16568,7 @@
   "86f0e888-2bac-4910-9246-b87ff22e996f": "2026-12-30T20:37:28Z",
   "d5404d84-87ae-43fc-bdc3-044f96e57883": "2026-12-30T20:03:36Z",
   "c67437e0-a5cb-4125-90e6-20aa705147c8": "2026-12-30T21:40:07Z",
-  "f1109684-046b-4d72-8d3a-e97a50ff4ef0": "2026-12-30T22:05:49Z"
+  "f1109684-046b-4d72-8d3a-e97a50ff4ef0": "2026-12-30T22:05:49Z",
+  "e72f826a-8342-47a2-9f4d-fe515a9327b2": "2026-12-30T22:18:30Z"
  }
 }
